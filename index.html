@@ -1,955 +1,1262 @@
-<!DOCTYPE html>
-<html lang="mr">
-<head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1e1b4b">
-<meta name="description" content="इयत्ता 5 वी गणित विषयासाठी मराठी माध्यमातील LBA आधारित प्रश्नपत्रिका जनरेटर - SmartGuruji.">
-<title>इयत्ता 5 वी गणित LBA प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>इयत्ता 2 री मराठी (प्रथम भाषा) - LBA / FA 15/20/30 गुण प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <style>
-
-/* =========================================================
-   SMARTGURUJI CLASS 5 MATHS LBA GENERATOR
-   UNIQUE CLASSES & IDS FOR WORDPRESS / BLOCKSY SECURITY
-   ========================================================= */
-
-#sgM5LbaWrapper,
-#sgM5LbaWrapper * {
-    box-sizing: border-box;
+body{margin:0;padding:0;background:#f1f5f9;color:#1e293b;-webkit-text-size-adjust:100%}
+#sg2MarLba26Root,#sg2MarLba26Root *{box-sizing:border-box}
+#sg2MarLba26Root{width:100%;max-width:1180px;margin:20px auto;padding:0 10px;font-family:"Mukta","Noto Sans Devanagari","Nirmala UI",Mangal,sans-serif!important;color:#1e293b!important;font-size:1.25rem;line-height:1.6}
+#sg2MarLba26Root .sg2m26-shell{background:#fff;border:1px solid #e2e8f0;border-radius:22px;overflow:hidden;box-shadow:0 18px 38px rgba(15,23,42,.08)}
+#sg2MarLba26Root .sg2m26-hero{padding:28px 20px 24px;text-align:center;color:#fff!important;background:linear-gradient(135deg,#0f766e,#0369a1 55%,#1e3a8a)}
+#sg2MarLba26Root .sg2m26-brand{display:flex;justify-content:center;align-items:center;gap:12px;margin-bottom:8px}
+#sg2MarLba26Root .sg2m26-logo{display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);font-size:28px}
+#sg2MarLba26Root .sg2m26-brand h2{margin:0!important;color:#fff!important;font-size:1.95rem!important;font-weight:800}
+#sg2MarLba26Root .sg2m26-hero h3{margin:0!important;color:#e0f2fe!important;font-size:1.4rem!important;font-weight:700}
+#sg2MarLba26Root .sg2m26-tags{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:12px}
+#sg2MarLba26Root .sg2m26-tag{padding:5px 13px;border-radius:999px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.28);color:#fff!important;font-size:.92rem;font-weight:700}
+#sg2MarLba26Root .sg2m26-work{padding:24px;background:#f8fafc}
+#sg2MarLba26Root .sg2m26-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#sg2MarLba26Root .sg2m26-card{background:#fff;border:1px solid #cbd5e1;border-radius:16px;padding:16px 18px;box-shadow:0 4px 8px rgba(15,23,42,.03)}
+#sg2MarLba26Root .sg2m26-full{grid-column:1/-1}
+#sg2MarLba26Root .sg2m26-label{display:flex;align-items:center;gap:9px;margin-bottom:9px;font-weight:800;font-size:1.08rem;color:#0f172a!important}
+#sg2MarLba26Root .sg2m26-step{padding:2px 9px;border-radius:8px;background:#ccfbf1;color:#0f766e!important;font-size:.88rem;font-weight:800}
+#sg2MarLba26Root .sg2m26-control{width:100%;padding:10px 13px;border:2px solid #cbd5e1;border-radius:10px;background:#fff!important;color:#0f172a!important;font:600 1.05rem inherit;-webkit-appearance:none;appearance:none}
+#sg2MarLba26Root select.sg2m26-control{background-image:linear-gradient(45deg,transparent 50%,#334155 50%),linear-gradient(135deg,#334155 50%,transparent 50%);background-position:calc(100% - 18px) calc(50% - 2px),calc(100% - 12px) calc(50% - 2px);background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:36px}
+#sg2MarLba26Root .sg2m26-control:focus{outline:none;border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.15)}
+#sg2MarLba26Root .sg2m26-marksTabs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#sg2MarLba26Root .sg2m26-modeTabs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#sg2MarLba26Root .sg2m26-tabBtn,#sg2MarLba26Root .sg2m26-markBtn{padding:11px 14px;border:2px solid #cbd5e1;border-radius:12px;background:#f8fafc;color:#1e293b!important;font:700 1.02rem inherit;cursor:pointer;transition:.2s;text-align:center}
+#sg2MarLba26Root .sg2m26-tabBtn:hover,#sg2MarLba26Root .sg2m26-markBtn:hover{border-color:#0f766e;background:#f0fdfa}
+#sg2MarLba26Root .sg2m26-tabBtn.sg2m26-active,#sg2MarLba26Root .sg2m26-markBtn.sg2m26-active{background:linear-gradient(135deg,#0f766e,#0369a1)!important;color:#fff!important;border-color:transparent;box-shadow:0 4px 12px rgba(3,105,161,.22)}
+#sg2MarLba26Root .sg2m26-lesson-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+#sg2MarLba26Root .sg2m26-catTabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#sg2MarLba26Root .sg2m26-catBtn{padding:5px 13px;border:1px solid #94a3b8;border-radius:20px;background:#fff;color:#1e293b!important;font:700 .92rem inherit;cursor:pointer}
+#sg2MarLba26Root .sg2m26-catBtn.sg2m26-catOn{background:#0f766e!important;color:#fff!important;border-color:#0f766e}
+#sg2MarLba26Root .sg2m26-selectall{padding:7px 13px;border:0;border-radius:9px;background:#334155!important;color:#fff!important;font:700 .94rem inherit;cursor:pointer}
+#sg2MarLba26Root .sg2m26-lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#sg2MarLba26Root .sg2m26-lesson{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;background:#f8fafc!important;border:1px solid #cbd5e1;border-radius:10px;cursor:pointer;font-size:1.02rem!important;font-weight:700!important;line-height:1.4;color:#0f172a!important;opacity:1!important;visibility:visible!important}
+#sg2MarLba26Root .sg2m26-lesson span{color:#0f172a!important;display:inline!important;visibility:visible!important}
+#sg2MarLba26Root .sg2m26-lesson:hover{background:#f0fdfa!important;border-color:#5eead4}
+#sg2MarLba26Root .sg2m26-lesson input{width:19px;height:19px;margin-top:3px;accent-color:#0f766e;flex-shrink:0}
+#sg2MarLba26Root .sg2m26-badge{display:inline-block!important;padding:1px 6px;border-radius:5px;font-size:.78rem!important;font-weight:800!important;margin-right:4px}
+#sg2MarLba26Root .sg2m26-bS1{background:#dbeafe!important;color:#1e40af!important}
+#sg2MarLba26Root .sg2m26-bS2{background:#fce7f3!important;color:#9d174d!important}
+#sg2MarLba26Root .sg2m26-actions{margin-top:18px;padding:16px;background:#fff;border:1px solid #cbd5e1;border-radius:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#sg2MarLba26Root .sg2m26-btn{width:100%;padding:12px 10px;border:0;border-radius:10px;color:#fff!important;font:800 1rem inherit;cursor:pointer;transition:.2s;box-shadow:0 5px 12px rgba(15,23,42,.11)}
+#sg2MarLba26Root .sg2m26-btn:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.06)}
+#sg2MarLba26Root .sg2m26-btn:disabled{opacity:.5;cursor:not-allowed}
+#sg2MarLba26Root .sg2m26-generate{background:linear-gradient(135deg,#7c3aed,#5b21b6)!important}
+#sg2MarLba26Root .sg2m26-key{background:#d97706!important}
+#sg2MarLba26Root .sg2m26-preview{background:#2563eb!important}
+#sg2MarLba26Root .sg2m26-print{background:#059669!important}
+#sg2MarLba26Root .sg2m26-status{display:none;margin-top:14px;padding:10px 14px;border-radius:10px;font-size:1.05rem;font-weight:700;text-align:center}
+#sg2MarLba26Root .sg2m26-ok{display:block;background:#dcfce7;color:#166534;border:1px solid #86efac}
+#sg2MarLba26Root .sg2m26-warn{display:block;background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
+#sg2MarLba26Root .sg2m26-previewArea{display:none;padding:24px;background:#e2e8f0;border-top:1px solid #cbd5e1;overflow-x:auto}
+#sg2MarLba26Root .sg2m26-previewBar{max-width:210mm;margin:0 auto 14px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+#sg2MarLba26Root .sg2m26-miniTab{padding:7px 16px;border:2px solid #94a3b8;border-radius:50px;background:#fff;color:#1e293b!important;font:700 .98rem inherit;cursor:pointer}
+#sg2MarLba26Root .sg2m26-miniTab.sg2m26-active{background:#0f766e!important;color:#fff!important;border-color:#0f766e}
+/* Class 2 Age-Appropriate Large & Clear Paper Typography */
+#sg2MarLba26Root .sg2m26-sheet{width:210mm;min-height:297mm;margin:0 auto;padding:13mm 14mm 20mm;background:#fff;color:#000!important;box-shadow:0 10px 30px rgba(0,0,0,.15);font-size:18px;line-height:1.78;position:relative;border:2.5px solid #000;outline:1px solid #000;outline-offset:-6px}
+#sg2MarLba26Root .sg2m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:10px;margin-bottom:16px}
+#sg2MarLba26Root .sg2m26-school{font-size:23px;font-weight:800;margin:0;color:#000!important}
+#sg2MarLba26Root .sg2m26-test{font-size:19px;font-weight:800;margin:3px 0 4px;color:#000!important}
+#sg2MarLba26Root .sg2m26-lessonInfo{font-size:15px;font-weight:700;color:#1e293b;margin:0 0 6px}
+#sg2MarLba26Root .sg2m26-modeBadge{display:inline-block;padding:2px 11px;border:1px solid #000;border-radius:4px;font-size:13.5px;font-weight:800;margin-bottom:5px}
+#sg2MarLba26Root .sg2m26-meta{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:16px;font-weight:800;flex-wrap:wrap;padding:0 4px}
+#sg2MarLba26Root .sg2m26-studentRow{display:flex;justify-content:space-between;gap:10px;margin-top:9px;padding-top:8px;border-top:1px dashed #555;font-size:15.5px;font-weight:700;flex-wrap:wrap}
+#sg2MarLba26Root .sg2m26-sec{margin-bottom:15px}
+#sg2MarLba26Root .sg2m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:18.5px;font-weight:800;margin:14px 0 8px;padding-bottom:3px;border-bottom:1.5px solid #94a3b8}
+#sg2MarLba26Root .sg2m26-qmarks{font-size:15px;font-weight:800;white-space:nowrap;margin-left:10px}
+#sg2MarLba26Root .sg2m26-qblock{margin:8px 0 13px;break-inside:avoid;page-break-inside:avoid}
+#sg2MarLba26Root .sg2m26-q{margin:5px 0 5px 10px;font-weight:700}
+#sg2MarLba26Root .sg2m26-picBox{display:flex;align-items:center;gap:14px;margin:6px 0 8px 22px;padding:10px 12px;border:1.5px solid #cbd5e1;border-radius:10px;background:#f8fafc}
+#sg2MarLba26Root .sg2m26-picSvg{flex-shrink:0;width:96px;height:80px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #94a3b8;border-radius:8px;padding:4px}
+#sg2MarLba26Root .sg2m26-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;margin:4px 0 6px 24px;font-size:16.5px;font-weight:600;align-items:start}
+#sg2MarLba26Root .sg2m26-ansLine{display:flex;align-items:flex-end;gap:8px;margin:7px 0 12px 24px;font-size:15.5px;font-weight:700;color:#222}
+#sg2MarLba26Root .sg2m26-line{flex:1;height:28px;border-bottom:1.4px dotted #444}
+#sg2MarLba26Root .sg2m26-box{width:94%;height:74px;margin:6px 0 12px 24px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 35px,#e2e8f0 35px,#e2e8f0 36px)}
+#sg2MarLba26Root .sg2m26-qpOnly .sg2m26-qblock{margin:6px 0 9px}
+#sg2MarLba26Root .sg2m26-keySheet{display:none;margin-top:24px;border-top:3px dashed #94a3b8;padding-top:16px}
+#sg2MarLba26Root .sg2m26-keyTitle{text-align:center;text-decoration:underline;font-size:20px;font-weight:800;margin:0 0 12px}
+#sg2MarLba26Root .sg2m26-keyAns{margin:4px 0 5px 18px;color:#b91c1c;font-weight:700;font-size:16.5px}
+#sg2MarLba26Root .sg2m26-watermark{position:absolute;right:14px;bottom:9px;font-size:10.5px;color:rgba(0,0,0,.42)!important;font-style:italic;font-weight:800;letter-spacing:.4px;pointer-events:none}
+@media(max-width:900px){#sg2MarLba26Root .sg2m26-actions{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){#sg2MarLba26Root .sg2m26-grid,#sg2MarLba26Root .sg2m26-modeTabs,#sg2MarLba26Root .sg2m26-lessons{grid-template-columns:1fr}#sg2MarLba26Root .sg2m26-full{grid-column:auto}}
+@media(max-width:600px){#sg2MarLba26Root .sg2m26-work{padding:16px}#sg2MarLba26Root .sg2m26-actions{grid-template-columns:1fr;padding:14px}#sg2MarLba26Root .sg2m26-marksTabs{grid-template-columns:1fr}#sg2MarLba26Root .sg2m26-sheet{width:100%;min-height:auto;padding:12px;font-size:16px}#sg2MarLba26Root .sg2m26-options{grid-template-columns:1fr;margin-left:12px}#sg2MarLba26Root .sg2m26-ansLine,#sg2MarLba26Root .sg2m26-box,#sg2MarLba26Root .sg2m26-picBox{margin-left:8px;width:96%}#sg2MarLba26Root .sg2m26-picBox{flex-direction:column;align-items:flex-start}}
+@media print{
+  body *{visibility:hidden}
+  #sg2MarLba26Root #sg2m26Paper,#sg2MarLba26Root #sg2m26Paper *{visibility:visible}
+  #sg2MarLba26Root #sg2m26KeySheet{display:none!important}
+  #sg2MarLba26Root #sg2m26Paper{position:absolute;left:0;top:0;width:100%;margin:0;box-shadow:none}
 }
-
-#sgM5LbaWrapper {
-    width: 100%;
-    max-width: 1180px;
-    margin: 28px auto;
-    padding: 0 10px;
-    font-family: "Noto Sans Devanagari", "Nirmala UI", "Mangal", "Segoe UI", Arial, sans-serif;
-    color: #1e293b;
-}
-
-/* MAIN APP SHELL */
-#sgM5LbaWrapper .sg5-app-shell {
-    position: relative;
-    overflow: hidden;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 24px;
-    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
-}
-
-/* TOP HERO SECTION */
-#sgM5LbaWrapper .sg5-hero-banner {
-    position: relative;
-    overflow: hidden;
-    padding: 35px 25px 30px;
-    text-align: center;
-    color: #ffffff;
-    background: linear-gradient(135deg, #0ea5e9 0%, #3730a3 50%, #1e1b4b 100%);
-}
-
-#sgM5LbaWrapper .sg5-brand-flex {
-    position: relative;
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin-bottom: 15px;
-}
-
-#sgM5LbaWrapper .sg5-logo-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 50px;
-    height: 50px;
-    border: 1px solid rgba(255,255,255,0.4);
-    border-radius: 14px;
-    background: rgba(255,255,255,0.15);
-    font-size: 1.5rem;
-    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-}
-
-#sgM5LbaWrapper .sg5-brand-title {
-    margin: 0 !important;
-    color: #ffffff !important;
-    font-size: 1.75rem !important;
-    font-weight: 900;
-    letter-spacing: 0.5px;
-}
-
-#sgM5LbaWrapper .sg5-main-heading {
-    position: relative;
-    z-index: 2;
-    margin: 0;
-    color: #f8fafc !important;
-    font-size: 1.35rem !important;
-    font-weight: 800;
-}
-
-#sgM5LbaWrapper .sg5-tags {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 15px;
-    position: relative;
-    z-index: 2;
-}
-
-#sgM5LbaWrapper .sg5-tag {
-    padding: 6px 14px;
-    border: 1px solid rgba(255,255,255,0.3);
-    border-radius: 50px;
-    background: rgba(0,0,0,0.2);
-    font-size: 1.2rem;
-    font-weight: 700;
-}
-
-/* WORKSPACE */
-#sgM5LbaWrapper .sg5-workspace {
-    padding: 30px;
-    background: #f8fafc;
-}
-
-#sgM5LbaWrapper .sg5-input-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-#sgM5LbaWrapper .sg5-form-group {
-    background: #ffffff;
-    padding: 20px;
-    border: 1px solid #cbd5e1;
-    border-radius: 16px;
-    box-shadow: 0 4px 6px rgba(15, 23, 42, 0.03);
-}
-
-#sgM5LbaWrapper .sg5-label-row {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 12px;
-}
-
-#sgM5LbaWrapper .sg5-step-badge {
-    background: #e2e8f0;
-    color: #334155;
-    padding: 4px 10px;
-    border-radius: 8px;
-    font-size: 1.2rem;
-    font-weight: 900;
-}
-
-#sgM5LbaWrapper .sg5-form-label {
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: #1e293b;
-    margin: 0;
-}
-
-#sgM5LbaWrapper .sg5-control {
-    width: 100%;
-    padding: 12px 15px;
-    border: 2px solid #cbd5e1;
-    border-radius: 10px;
-    font-family: inherit;
-    font-size: 1.2rem;
-    font-weight: 600;
-    color: #0f172a;
-    transition: all 0.2s ease;
-}
-
-#sgM5LbaWrapper .sg5-control:focus {
-    outline: none;
-    border-color: #0ea5e9;
-    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
-}
-
-/* ACTION BUTTONS */
-#sgM5LbaWrapper .sg5-actions-panel {
-    margin-top: 25px;
-    padding: 20px;
-    background: #ffffff;
-    border: 1px solid #cbd5e1;
-    border-radius: 16px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
-}
-
-#sgM5LbaWrapper .sg5-btn {
-    padding: 14px;
-    border: none;
-    border-radius: 10px;
-    font-family: inherit;
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: #ffffff !important;
-    cursor: pointer;
-    transition: transform 0.2s, filter 0.2s;
-    text-align: center;
-}
-
-#sgM5LbaWrapper .sg5-btn:hover:not(:disabled) {
-    transform: translateY(-2px);
-    filter: brightness(1.1);
-}
-
-#sgM5LbaWrapper .sg5-btn:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-#sgM5LbaWrapper .sg5-btn-generate { background: #2563eb; }
-#sgM5LbaWrapper .sg5-btn-key { background: #d97706; }
-#sgM5LbaWrapper .sg5-btn-preview { background: #7c3aed; }
-#sgM5LbaWrapper .sg5-btn-print { background: #059669; }
-
-/* PREVIEW AREA */
-#sgM5LbaWrapper .sg5-preview-section {
-    display: none;
-    padding: 30px;
-    background: #e2e8f0;
-    border-top: 1px solid #cbd5e1;
-}
-
-#sgM5LbaWrapper .sg5-a4-sheet {
-    width: 210mm;
-    min-height: 297mm;
-    margin: 0 auto;
-    padding: 15mm;
-    background: #ffffff;
-    color: #000000;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-    font-size: 1.2rem;
-    line-height: 1.5;
-    position: relative;
-    padding-bottom: 50px;
-}
-
-/* WATERMARK */
-#sgM5LbaWrapper .sg5-watermark {
-    position: absolute;
-    bottom: 15px;
-    right: 20px;
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: rgba(0, 0, 0, 0.3);
-    font-style: italic;
-    pointer-events: none;
-    z-index: 10;
-}
-
-/* PAPER TYPOGRAPHY */
-#sgM5LbaWrapper .sg5-paper-header {
-    text-align: center;
-    border-bottom: 2px solid #000;
-    padding-bottom: 10px;
-    margin-bottom: 15px;
-}
-#sgM5LbaWrapper .sg5-school-title { font-size: 1.5rem; font-weight: 900; margin: 0; }
-#sgM5LbaWrapper .sg5-exam-title { font-size: 1.3rem; font-weight: 800; margin: 5px 0; }
-#sgM5LbaWrapper .sg5-meta-row { display: flex; justify-content: space-between; font-weight: 700; margin-top: 10px; font-size: 1.2rem; }
-#sgM5LbaWrapper .sg5-q-main { font-weight: 900; font-size: 1.2rem; margin: 15px 0 5px; }
-#sgM5LbaWrapper .sg5-q-sub { font-weight: 600; margin: 8px 0 4px 15px; }
-#sgM5LbaWrapper .sg5-options { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-left: 30px; margin-bottom: 10px; }
-#sgM5LbaWrapper .sg5-ans-line { width: 95%; height: 20px; border-bottom: 1px dotted #666; margin: 5px 0 10px 30px; }
-#sgM5LbaWrapper .sg5-ans-box { width: 95%; height: 60px; border: 1px solid #999; margin: 5px 0 10px 30px; }
-
-/* ANSWER KEY STYLING */
-#sgM5LbaWrapper .sg5-key-sheet {
-    display: none; 
-    margin-top: 20px;
-    border-top: 3px dashed #cbd5e1;
-    padding-top: 20px;
-}
-#sgM5LbaWrapper .sg5-key-title {
-    text-align: center; font-size: 20px; font-weight: 900; text-decoration: underline; margin-bottom: 15px;
-}
-#sgM5LbaWrapper .sg5-key-ans { font-weight: 800; color: #b91c1c; margin-left: 30px; margin-bottom: 5px;}
-
-/* RESPONSIVE */
-@media(max-width: 900px) {
-    #sgM5LbaWrapper .sg5-input-grid, #sgM5LbaWrapper .sg5-actions-panel { grid-template-columns: 1fr 1fr; }
-}
-@media(max-width: 600px) {
-    #sgM5LbaWrapper .sg5-input-grid, #sgM5LbaWrapper .sg5-actions-panel { grid-template-columns: 1fr; }
-    #sgM5LbaWrapper .sg5-a4-sheet { width: 100%; padding: 10px; }
-}
-
-
-
-
-/* GitHub Pages / mobile / isolated printing improvements */
-#sgM5LbaWrapper .sg5-preview-section {
-    overflow-x: auto;
-}
-#sgM5LbaWrapper .sg5-a4-sheet {
-    max-width: 100%;
-    overflow-wrap: anywhere;
-}
-#sgM5LbaWrapper .sg5-control,
-#sgM5LbaWrapper .sg5-btn {
-    min-height: 46px;
-}
-@media (max-width: 600px) {
-    #sgM5LbaWrapper .sg5-workspace { padding: 16px; }
-    #sgM5LbaWrapper .sg5-form-group { padding: 16px; }
-    #sgM5LbaWrapper .sg5-hero-banner { padding: 25px 14px; }
-    #sgM5LbaWrapper .sg5-brand-title { font-size: 1.5rem !important; }
-    #sgM5LbaWrapper .sg5-main-heading { font-size: 1.2rem !important; }
-    #sgM5LbaWrapper .sg5-a4-sheet { min-width: 0; }
-}
-
 </style>
-</head>
-<body>
-<div id="sgM5LbaWrapper">
 
 
 
-<div class="sg5-app-shell">
-    
-    <!-- HEADER -->
-    <header class="sg5-hero-banner">
-        <div class="sg5-brand-flex">
-            <div class="sg5-logo-icon">📘</div>
-            <h2 class="sg5-brand-title">SmartGuruji</h2>
-        </div>
-        <h3 class="sg5-main-heading">इयत्ता 5 वी (गणित) – LBA प्रश्नपत्रिका जनरेटर</h3>
-        <div class="sg5-tags">
-            <span class="sg5-tag">📝 LBA आधारित</span>
-            <span class="sg5-tag">🎯 10 गुण</span>
-            <span class="sg5-tag">📄 A4 Print</span>
-            <span class="sg5-tag">✍️ मराठी माध्यम</span>
-        </div>
-    </header>
+<div id="sg2MarLba26Root">
+<div class="sg2m26-shell">
+<header class="sg2m26-hero">
+  <div class="sg2m26-brand"><div class="sg2m26-logo">📚</div><h2>SmartGuruji</h2></div>
+  <h3>इयत्ता 2 री मराठी (प्रथम भाषा) – LBA / FA प्रश्नपत्रिका जनरेटर</h3>
+  <div class="sg2m26-tags">
+    <span class="sg2m26-tag">📘 LBA 2026-27</span>
+    <span class="sg2m26-tag">🎯 15 / 20 / 30 गुण</span>
+    <span class="sg2m26-tag">📚 सर्व 19 पाठ व कविता</span>
+    <span class="sg2m26-tag">🖼️ चित्र आधारित सोपे प्रश्न</span>
+  </div>
+</header>
 
-    <!-- WORKSPACE -->
-    <section class="sg5-workspace">
-        <div class="sg5-input-grid">
-            
-            <!-- School Name -->
-            <div class="sg5-form-group">
-                <div class="sg5-label-row">
-                    <span class="sg5-step-badge">01</span>
-                    <label class="sg5-form-label">शाळेचे नाव (School Name)</label>
-                </div>
-                <input type="text" id="sg5School" class="sg5-control" placeholder="उदा. सरकारी उच्च प्राथमिक शाळा">
-            </div>
+<section class="sg2m26-work">
+<div class="sg2m26-grid">
+  <div class="sg2m26-card">
+    <div class="sg2m26-label"><span class="sg2m26-step">1</span>शाळेचे नाव</div>
+    <input id="sg2m26School" class="sg2m26-control" type="text" placeholder="उदा. सरकारी मराठी उच्च प्राथमिक शाळा">
+  </div>
+  <div class="sg2m26-card">
+    <div class="sg2m26-label"><span class="sg2m26-step">2</span>चाचणीचे नाव</div>
+    <input id="sg2m26Test" class="sg2m26-control" type="text" placeholder="उदा. आकारिक मूल्यमापन (FA) / LBA घटक चाचणी">
+  </div>
 
-            <!-- Marks Selection -->
-            <div class="sg5-form-group">
-                <div class="sg5-label-row">
-                    <span class="sg5-step-badge">02</span>
-                    <label class="sg5-form-label">गुण निवडा (Marks)</label>
-                </div>
-                <select id="sg5Marks" class="sg5-control">
-                    <option value="10">10 गुण (10 Marks)</option>
-                </select>
-            </div>
+  <div class="sg2m26-card">
+    <div class="sg2m26-label"><span class="sg2m26-step">3</span>एकूण गुण निवडा (15 / 20 / 30)</div>
+    <div class="sg2m26-marksTabs" id="sg2m26MarksTabs">
+      <button type="button" class="sg2m26-markBtn" data-marks="15">15 गुण</button>
+      <button type="button" class="sg2m26-markBtn sg2m26-active" data-marks="20">20 गुण</button>
+      <button type="button" class="sg2m26-markBtn" data-marks="30">30 गुण</button>
+    </div>
+  </div>
 
-            <!-- Select Topic -->
-            <div class="sg5-form-group">
-                <div class="sg5-label-row">
-                    <span class="sg5-step-badge">03</span>
-                    <label class="sg5-form-label">पाठ निवडा (Select Chapter)</label>
-                </div>
-                <select id="sg5Chapter" class="sg5-control">
-                    <option value="1">1. 5 अंकी संख्या</option>
-                    <option value="2">2. बेरीज</option>
-                    <option value="3">3. वजाबाकी</option>
-                    <option value="4">4. अवयव आणि पट</option>
-                    <option value="5">5. अपूर्णांक</option>
-                    <option value="6">6. कोन</option>
-                    <option value="7">7. वर्तुळ रचना</option>
-                    <option value="8">8. लांबी</option>
-                    <option value="9">9. परिमिती आणि क्षेत्रफळ</option>
-                    <option value="10">10. माहिती संकलन व विवरण</option>
-                    <option value="11">11. गुणाकार</option>
-                    <option value="12">12. भागाकार</option>
-                    <option value="13">13. बौद्धिक अंकगणित</option>
-                    <option value="14">14. दशांश अपूर्णांक</option>
-                    <option value="15">15. आर्थिक व्यवहार (पैसे)</option>
-                    <option value="16">16. वजन आणि घनफळ</option>
-                    <option value="17">17. वेळ</option>
-                    <option value="18">18. सममितीय आकृत्या</option>
-                    <option value="19">19. त्रिमितीय आकृत्या</option>
-                    <option value="20">20. आकृतीबंध</option>
-                </select>
-            </div>
-            
-            
-            
-        </div>
+  <div class="sg2m26-card">
+    <div class="sg2m26-label"><span class="sg2m26-step">4</span>वेळ निवडा</div>
+    <select id="sg2m26Time" class="sg2m26-control">
+      <option value="30">वेळ: 30 मिनिटे</option>
+      <option value="45" selected="">वेळ: 45 मिनिटे</option>
+      <option value="60">वेळ: 60 मिनिटे</option>
+    </select>
+  </div>
 
-        <!-- ACTIONS -->
-        <div class="sg5-actions-panel">
-            <button id="sg5BtnGenerate" class="sg5-btn sg5-btn-generate">📄 पेपर तयार करा</button>
-            <button id="sg5BtnKey" class="sg5-btn sg5-btn-key" disabled="">🔑 उत्तरतालिका दाखवा/लपवा</button>
-            <button id="sg5BtnPreview" class="sg5-btn sg5-btn-preview" disabled="">👁️ Preview पाहा</button>
-            <button id="sg5BtnPrint" class="sg5-btn sg5-btn-print" disabled="">🖨️ Print / Save PDF</button>
-        </div>
-    </section>
+  <div class="sg2m26-card sg2m26-full">
+    <div class="sg2m26-label"><span class="sg2m26-step">5</span>पेपर / PDF चा प्रकार निवडा</div>
+    <div class="sg2m26-modeTabs">
+      <button type="button" class="sg2m26-tabBtn sg2m26-active" data-mode="qcas">📝 प्रश्न-कम-उत्तरपत्रिका (Question Cum Answer Sheet)</button>
+      <button type="button" class="sg2m26-tabBtn" data-mode="qp">📄 फक्त प्रश्नपत्रिका (Question Paper Only)</button>
+    </div>
+  </div>
 
-    <!-- PREVIEW AREA (QUESTION PAPER) -->
-    <section id="sg5PreviewArea" class="sg5-preview-section">
-        <div id="sg5PaperTarget" class="sg5-a4-sheet">
-            <!-- JS Will Inject Question Paper Here -->
-        </div>
-    </section>
-
+  <div class="sg2m26-card sg2m26-full">
+    <div class="sg2m26-lesson-head">
+      <div class="sg2m26-label" style="margin:0"><span class="sg2m26-step">6</span>एक किंवा अनेक पाठ निवडा (सर्व 19 घटक – पाठ 1 ते 19)</div>
+      <button type="button" id="sg2m26SelectAll" class="sg2m26-selectall">दिसणारे सर्व निवडा / काढा</button>
+    </div>
+    <div class="sg2m26-catTabs" id="sg2m26CatTabs">
+      <button type="button" class="sg2m26-catBtn sg2m26-catOn" data-cat="all">सर्व (19)</button>
+      <button type="button" class="sg2m26-catBtn" data-cat="s1">प्रथम सत्र (पाठ 1 ते 10)</button>
+      <button type="button" class="sg2m26-catBtn" data-cat="s2">द्वितीय सत्र (पाठ 11 ते 19)</button>
+    </div>
+    <div class="sg2m26-lessons" id="sg2m26Lessons"></div>
+  </div>
 </div>
 
-
+<div class="sg2m26-actions">
+  <button type="button" id="sg2m26Generate" class="sg2m26-btn sg2m26-generate">📄 पेपर तयार करा</button>
+  <button type="button" id="sg2m26Key" class="sg2m26-btn sg2m26-key" disabled="">🔑 उत्तरतालिका दाखवा / लपवा</button>
+  <button type="button" id="sg2m26Preview" class="sg2m26-btn sg2m26-preview" disabled="">👁️ Preview पाहा</button>
+  <button type="button" id="sg2m26Print" class="sg2m26-btn sg2m26-print" disabled="">🖨️ Print / Save PDF</button>
 </div>
+<div id="sg2m26Status" class="sg2m26-status"></div>
+</section>
+
+<section id="sg2m26PreviewArea" class="sg2m26-previewArea">
+  <div class="sg2m26-previewBar">
+    <button type="button" class="sg2m26-miniTab sg2m26-active" data-mode="qcas">📝 Question Cum Answer Sheet</button>
+    <button type="button" class="sg2m26-miniTab" data-mode="qp">📄 Question Paper Only</button>
+  </div>
+  <div id="sg2m26Paper" class="sg2m26-sheet"></div>
+</section>
+</div>
+</div>
+
 <script>
 (function(){
-    "use strict";
-    if(window.__SG5MathsLbaLoaded) return;
-    window.__SG5MathsLbaLoaded = true;
+"use strict";
+function initSg2Mar26(){
+var root=document.getElementById("sg2MarLba26Root");
+if(!root||root.getAttribute("data-ready")==="1") return;
+root.setAttribute("data-ready","1");
 
-    /* DATABASE: Framework for Class 5 Maths Marathi Medium PDF Content */
-    /* 10 Marks Format: MCQ (2x1) + Fill/Short (2x1) + Solve (2x2) + Word Problem (1x2) = 10 Marks */
-    
-    var DB = {
-        "1": {
-            title: "5 अंकी संख्या",
-            mcq: [
-                { q: "१. 70,000 मधील दहा हजाराचे गट.", opts: ["2", "8", "7", "6"], ans: "7" },
-                { q: "२. 93,415 मधील 9 ची स्थानिक किंमत-", opts: ["9", "90000", "900", "9000"], ans: "90000" }
-            ],
-            fill: [
-                { q: "१. 75,384 च्या मागील संख्या लिहा.", ans: "75383" },
-                { q: "२. पस्तीस हजार चारशे बारा हे अंकात लिहा.", ans: "35,412" }
-            ],
-            solve: [
-                { q: "१. अधोरेखित अंकाची स्थानिक किंमत आणि दर्शनी किंमत लिहा: 82471 (येथे 8 अधोरेखित आहे)", ans: "स्थानिक किंमत: 80000, दर्शनी किंमत: 8" },
-                { q: "२. उतरत्या क्रमात लिहा: 32,654,  43,765,  21,435,  54,786", ans: "54,786,  43,765,  32,654,  21,435" }
-            ],
-            long: [
-                { q: "१. खालील संख्या विस्तार रूपात लिहा: 95,361", ans: "9 x 10,000 + 5 x 1,000 + 3 x 100 + 6 x 10 + 1 x 1" }
-            ]
-        },
-        "2": {
-            title: "बेरीज",
-            mcq: [
-                { q: "१. 20,000 + 30,000 = ?", opts: ["50,000", "60,000", "20,000", "40,000"], ans: "50,000" },
-                { q: "२. 40,000 + 12,000 = ?", opts: ["62,000", "52,000", "32,000", "12,000"], ans: "52,000" }
-            ],
-            fill: [
-                { q: "१. 69,000 + _____ = 70,000", ans: "1,000" },
-                { q: "२. 38,000 + 2,000 = _____", ans: "40,000" }
-            ],
-            solve: [
-                { q: "१. बेरीज करा: 36,417 + 32,532 = ?", ans: "68,949" },
-                { q: "२. किंमत काढा: 25,700 + 2,246 + 16,413 = ?", ans: "44,359" }
-            ],
-            long: [
-                { q: "१. रामनहळळीची लोकसंख्या 12,389 आणि सोमनहळळीची लोकसंख्या 11,089 आहे. दोन्ही गावाची एकूण लोकसंख्या किती ?", ans: "23,478" }
-            ]
-        },
-        "3": {
-            title: "वजाबाकी",
-            mcq: [
-                { q: "१. 26235 - 12124 = 14111 ह्यामधील व्यवकलक कोणता?", opts: ["14111", "12124", "26235", "यापैकी नाही"], ans: "12124" },
-                { q: "२. वजा करावयाच्या संख्येला काय म्हणतात?", opts: ["व्यवकल्य", "व्यवकलक", "गुणक", "बाकी"], ans: "व्यवकलक" }
-            ],
-            fill: [
-                { q: "१. 40000 - 16543 = _____", ans: "23457" },
-                { q: "२. 20000 - 8625 = _____", ans: "11375" }
-            ],
-            solve: [
-                { q: "१. वजाबाकी करा: 42695 - 20746", ans: "21949" },
-                { q: "२. 67215 मधून किती वजा केल्यास 28941 होतात?", ans: "38274" }
-            ],
-            long: [
-                { q: "१. दोन संख्यांची बेरीज 87065 आहे. त्यामधील एक संख्या 49726 आहे तर दुसरी संख्या शोधा.", ans: "37339" }
-            ]
-        },
-        "4": {
-            title: "अवयव आणि पट",
-            mcq: [
-                { q: "१. खालीलपैकी 8 ची पट", opts: ["2", "6", "32", "4"], ans: "32" },
-                { q: "२. 15 चे अवयव कोणते?", opts: ["4, 3, 6, 5", "1, 2, 3, 4", "1, 3, 5, 15", "2, 4, 6, 8"], ans: "1, 3, 5, 15" }
-            ],
-            fill: [
-                { q: "१. 2 ही संख्या _________ आहे.", ans: "अविभाज्य" },
-                { q: "२. 10 ही संख्या _________ आहे.", ans: "भाज्य" }
-            ],
-            solve: [
-                { q: "१. 20 आणि 30 मधील तीनच्या पटीतील सर्व संख्या लिहा.", ans: "21, 24, 27" },
-                { q: "२. 6 आणि 15 चे सामायिक अवयव लिहा.", ans: "1, 3" }
-            ],
-            long: [
-                { q: "१. 48 चा अवयव वृक्ष तयार करा.", ans: "48 चे अवयव: 6 x 8, पुढे 6 चे 2 x 3 आणि 8 चे 2 x 4 (किंवा 2 x 2 x 2)." }
-            ]
-        },
-        "5": {
-            title: "अपूर्णांक",
-            mcq: [
-                { q: "१. 2/4 ह्या अपूर्णांकातील अंश कोणता?", opts: ["4", "2/4", "2", "4/2"], ans: "2" },
-                { q: "२. अर्धा हे अपूर्णांकात असे लिहितात-", opts: ["1/3", "2/3", "2/4", "1/2"], ans: "1/2" }
-            ],
-            fill: [
-                { q: "१. 6/12 चे संक्षिप्त रूप ________ आहे.", ans: "1/2" },
-                { q: "२. 3/7 मधील अंश ________ आहे.", ans: "3" }
-            ],
-            solve: [
-                { q: "१. दोन षष्ठमांश अंकात लिहा.", ans: "2/6" },
-                { q: "२. 12 चे 1/3 भाग म्हणजे किती?", ans: "4" }
-            ],
-            long: [
-                { q: "१. राजूने त्याच्याकडील 12 चॉकलेटपैकी 2/6 भाग आपल्या मित्राला दिला. तर राजूने मित्राला दिलेल्या चॉकलेटची संख्या किती?", ans: "4 चॉकलेट" }
-            ]
-        },
-        "6": {
-            title: "कोन",
-            mcq: [
-                { q: "१. घड्याळात 6.00 वाजले असताना काट्यांमधील कोन किती असतो?", opts: ["120°", "45°", "180°", "90°"], ans: "180°" },
-                { q: "२. सरळकोनाचे माप किती?", opts: ["80°", "90°", "45°", "180°"], ans: "180°" }
-            ],
-            fill: [
-                { q: "१. 90° पेक्षा कमी असलेल्या कोनाला ________ कोन म्हणतात.", ans: "लघुकोन" },
-                { q: "२. 90° च्या कोनाला ________ म्हणतात.", ans: "काटकोन" }
-            ],
-            solve: [
-                { q: "१. विशाल कोन 180 अंशाचा असतो. (चूक की बरोबर ओळखा)", ans: "चूक" },
-                { q: "२. घड्याळात 3 वाजले की 90 अंशाचा कोन दर्शवितो. (चूक की बरोबर ओळखा)[span_40][span_40]", ans: "बरोबर" }
-            ],
-            long: [
-                { q: "१. मापांच्या आधारे खालील कोनांचे वर्गीकरण करा: 110°, 90°, 15°, 180°", ans: "लघुकोन: 15°, काटकोन: 90°, विशालकोन: 110°, सरळकोन: 180°" }
-            ]
-        },
-        "7": {
-            title: "वर्तुळ रचना",
-            mcq: [
-                { q: "१. केंद्रबिंदूपासून परिघावरील बिंदूला जोडणारी रेषा म्हणजे काय?", opts: ["त्रिज्या", "व्यास", "ज्या", "वर्तुळखंड"], ans: "त्रिज्या" },
-                { q: "२. वर्तुळाला ________ नसतात.", opts: ["बिंदू", "त्रिज्या", "कडा", "परिघ"], ans: "कडा" }
-            ],
-            fill: [
-                { q: "१. एका वर्तुळाला फक्त एकच ________ असते.", ans: "केंद्रबिंदू" },
-                { q: "२. त्रिज्या व्यासाच्या ________ असते.", ans: "अर्धी" }
-            ],
-            solve: [
-                { q: "१. वर्तुळ म्हणजे काय?", ans: "एका प्रतलातील एका निश्चित बिंदूपासून समान अंतरावर काढलेली वक्राकार रेषा." },
-                { q: "२. वर्तुळातील त्रिज्यांची संख्या किती असते?", ans: "असंख्य" }
-            ],
-            long: [
-                { q: "१. भूमिती टूलबॉक्समधील साधनांची नावे सांगा.", ans: "मोजपट्टी, विभाजक, कैवार, कोनमापक, त्रिकोणी गुण्या." }
-            ]
-        },
-        "8": {
-            title: "लांबी",
-            mcq: [
-                { q: "१. वस्तूची लांबी मोजण्याचे प्रमाणित एकक कोणते?", opts: ["कि. मी.", "मीटर", "सें. मी.", "मी. मी."], ans: "मीटर" },
-                { q: "२. लांबी 9 कि.मी. म्हणजे किती मीटर?", opts: ["90 मी.", "9000 मी", "900 मी", "9 मी"], ans: "9000 मी" }
-            ],
-            fill: [
-                { q: "१. 642 सें.मी. म्हणजे ________ मीटर.", ans: "6.42" },
-                { q: "२. 1 किलोमीटर = ________ मीटर.", ans: "1000" }
-            ],
-            solve: [
-                { q: "१. 15 कि.मी.चे मीटर मध्ये रूपांतर करा.", ans: "15000 मी" },
-                { q: "२. 429 सेंटीमीटरचे मीटर मध्ये रूपांतर करा.", ans: "4.29 मी" }
-            ],
-            long: [
-                { q: "१. 22 मी. 71 सें. मी. व 14 मी. 30 सें. मी. ची बेरीज करा.", ans: "37 मी. 01 सें. मी." }
-            ]
-        },
-        "9": {
-            title: "परिमिती आणि क्षेत्रफळ",
-            mcq: [
-                { q: "१. आयताच्या विरुद्ध बाजू समान असतात.", opts: ["बरोबर", "चूक", "सांगता येत नाही", "पर्याय नाही"], ans: "बरोबर" },
-                { q: "२. 5 सेंटिमीटर बाजू असणाऱ्या चौरसाची परिमिती किती?", opts: ["12 सें.मी.", "20 सें.मी.", "15 सें.मी.", "6 सें.मी."], ans: "20 सें.मी." }
-            ],
-            fill: [
-                { q: "१. आयताची परिमिती = 2 x (________).", ans: "लांबी + रुंदी" },
-                { q: "२. चौरसाची परिमिती त्याच्या लांबीच्या ________ पट असते.", ans: "4" }
-            ],
-            solve: [
-                { q: "१. एका चौरसाकार मैदानाची लांबी 80 मीटर आहे तर परिमिती काढा.", ans: "320 मीटर" },
-                { q: "२. चौरसाकार पत्र्याची लांबी 21 सेमी आहे, तर क्षेत्रफळ काढा.", ans: "441 चौ. सें. मी." }
-            ],
-            long: [
-                { q: "१. एका आयताकार शेताची लांबी 150 मी. व रुंदी 120 मी. आहे तर त्या शेताचे क्षेत्रफळ किती?", ans: "18000 चौ.मी." }
-            ]
-        },
-        "10": {
-            title: "माहिती संकलन व विवरण",
-            mcq: [
-                { q: "१. संग्रहित माहिती चित्र रूपात दाखवण्यासाठी आवश्यक असणारी गोष्ट.", opts: ["चित्र", "नकाशा", "चित्रालेख", "आलेख"], ans: "चित्रालेख" },
-                { q: "२. माहिती उभ्या सरळ किंवा आडव्या स्तंभामध्ये दाखवण्याऱ्या आलेख.", opts: ["कच्चा आलेख", "स्तंभालेख", "चित्रालेख", "चौकआलेख"], ans: "स्तंभालेख" }
-            ],
-            fill: [
-                { q: "१. चित्रालेख म्हणजे काय?", ans: "संग्रहित माहिती चित्ररूपाने दाखवणे" },
-                { q: "२. 1 वर्तुळ = 5 विद्यार्थी, तर 4 वर्तुळे = ________ विद्यार्थी.", ans: "20" }
-            ],
-            solve: [
-                { q: "१. योग्य क्रम लावा: माहिती संग्रह, कोष्टक, वर्गीकरण, विश्लेषण", ans: "माहिती संग्रह, वर्गीकरण, कोष्टक, विश्लेषण" },
-                { q: "२. रवीकडे 10 चेंडू आणि राजूकडे 5 चेंडू आहेत. (1 चित्र = 5 चेंडू) हे चित्रालेखात कसे दाखवाल?", ans: "रवी = 2 चित्रे, राजू = 1 चित्र" }
-            ],
-            long: [
-                { q: "१. स्तंभालेख तयार करण्यासाठी वापरण्यात येणाऱ्या पायऱ्या कोणत्या?", ans: "काटकोनात छेदणाऱ्या रेषा काढणे, समान रुंदीचे स्तंभ घेणे, योग्य प्रमाण घेणे, स्तंभांना नाव आणि रंग देणे." }
-            ]
-        },
-        "11": {
-            title: "गुणाकार",
-            mcq: [
-                { q: "१. एका संख्येला दुसऱ्या संख्येने गुणले असता येणाऱ्या संख्येला काय म्हणतात?", opts: ["भागाकार", "बेरीज", "गुणाकार", "वजाबाकी"], ans: "गुणाकार" },
-                { q: "२. (4 x 5) x 3 = ?", opts: ["40", "90", "80", "60"], ans: "60" }
-            ],
-            fill: [
-                { q: "१. 30 x 700 = ________", ans: "21000" },
-                { q: "२. 156 x 137 चा गुणाकार ________ येतो.", ans: "21372" }
-            ],
-            solve: [
-                { q: "१. गुणाकार शोधा: 10093 x 3", ans: "30279" },
-                { q: "२. गुणाकार शोधा: 8261 x 8", ans: "66088" }
-            ],
-            long: [
-                { q: "१. एका शाळेत 28 खोल्या आहेत, प्रत्येक खोलीत 32 विद्यार्थी आहेत, तर त्या शाळेत एकूण विद्यार्थी किती ?", ans: "896 विद्यार्थी" }
-            ]
-        },
-        "12": {
-            title: "भागाकार",
-            mcq: [
-                { q: "१. वस्तूंना समान प्रमाणात विभागण्याच्या प्रक्रियेला काय म्हणतात?", opts: ["बेरीज", "वजाबाकी", "गुणाकार", "भागाकार"], ans: "भागाकार" },
-                { q: "२. भाज्य = भाजक x ________ + बाकी", opts: ["भाज्य", "भागाकार", "शेष", "शून्य"], ans: "भागाकार" }
-            ],
-            fill: [
-                { q: "१. 64 ÷ 4 या क्रियेतील भागाकार ________ येतो.", ans: "16" },
-                { q: "२. 360 ÷ 9 ही क्रिया केल्यानंतर येणारी बाकी ________ आहे.", ans: "0" }
-            ],
-            solve: [
-                { q: "१. उदाहरणे सोडवा: 648 ÷ 12 = ?", ans: "54" },
-                { q: "२. उदाहरणे सोडवा: 3647 ला 9 ने भाग द्या.", ans: "भागाकार 405, बाकी 2" }
-            ],
-            long: [
-                { q: "१. एका शिंप्याकडे 18 मीटर शर्टाचे कापड आहे. त्यातून त्याने 9 शर्ट शिवले. तर प्रत्येक शर्ट शिवण्यासाठी लागणारे कापड किती ?", ans: "2 मीटर" }
-            ]
-        },
-        "13": {
-            title: "बौद्धिक अंकगणित",
-            mcq: [
-                { q: "१. 395 ची दशक स्थानापर्यंत अंदाजे किंमत सांगा.", opts: ["300", "400", "350", "390"], ans: "400" },
-                { q: "२. 1275 ची शतक स्थानापर्यंत अंदाजे किंमत सांगा.", opts: ["1300", "1280", "1250", "1000"], ans: "1300" }
-            ],
-            fill: [
-                { q: "१. 583 ची दशसहस्त्र स्थानापर्यंतची अंदाजे किंमत ________ आहे.", ans: "0" },
-                { q: "२. 2837 ची दशक स्थानापर्यंतची अंदाजे किंमत ________ आहे.", ans: "2840" }
-            ],
-            solve: [
-                { q: "१. 2462 आणि 3487 यांच्या बेरजेची दशक स्थानापर्यंत अंदाजे किंमत काढा.", ans: "5950" },
-                { q: "२. 1249 आणि 48 यांच्या गुणाकाराची कमाल स्थानापर्यंत अंदाजे किंमत काढा.", ans: "50000" }
-            ],
-            long: [
-                { q: "१. 86,853 आणि 47,829 यांच्या वजाबाकीची शतक स्थानापर्यंत अंदाजे किंमत काढा.", ans: "39100" }
-            ]
-        },
-        "14": {
-            title: "दशांश अपूर्णांक",
-            mcq: [
-                { q: "१. 1/2 ही संख्या दशांशात लिहा.", opts: ["0.2", "0.5", "1.2", "0.05"], ans: "0.5" },
-                { q: "२. 'शून्य बिंदू एक दोन' हे अंकात लिहा.", opts: ["0.012", "0.21", "0.12", "1.20"], ans: "0.12" }
-            ],
-            fill: [
-                { q: "१. 2 रुपये 15 पैसे दशांशात ________ असे लिहितात.", ans: "2.15" },
-                { q: "२. 15 मीटर 6 सेंटीमीटर दशांशात ________ असे लिहितात.", ans: "15.06" }
-            ],
-            solve: [
-                { q: "१. 2/5 चे दशांशात रूपांतर करा.", ans: "0.4" },
-                { q: "२. 108.06 हे अक्षरात लिहा.", ans: "एकशे आठ बिंदू शून्य सहा" }
-            ],
-            long: [
-                { q: "१. खालील अपूर्णांक दशांशात लिहा: 2/10, 3/10, 12/100", ans: "0.2,  0.3,  0.12" }
-            ]
-        },
-        "15": {
-            title: "आर्थिक व्यवहार (पैसे)",
-            mcq: [
-                { q: "१. 1 रुपये = ________ पैसे.", opts: ["10", "100", "1000", "50"], ans: "100" },
-                { q: "२. 12 चॉकलेटस् ची किंमत 96 रुपये असल्यास एका चॉकलेटची किंमत?", opts: ["6", "7", "8", "9"], ans: "8" }
-            ],
-            fill: [
-                { q: "१. 5.20 रुपये - 2.10 रुपये = ________ रुपये", ans: "3.10" },
-                { q: "२. 26.10 रुपये x 2 = ________ रुपये", ans: "52.20" }
-            ],
-            solve: [
-                { q: "१. 325 पैसे रुपयांमध्ये लिहिल्यास कसे लिहाल?", ans: "3.25 रुपये" },
-                { q: "२. एका पिशवीची किंमत 15.20 रुपये असल्यास अशा 6 पिशव्यांची किंमत किती ?", ans: "91.20 रुपये" }
-            ],
-            long: [
-                { q: "१. विनोद मोलमजुरी करून सात दिवसांमध्ये 9436 रुपये कमावतो. तर त्याचे एका दिवसाचे उत्पन्न किती ?", ans: "1348 रुपये" }
-            ]
-        },
-        "16": {
-            title: "वजन आणि घनफळ",
-            mcq: [
-                { q: "१. 1 किलोग्रॅम = ________ ग्रॅम", opts: ["10", "100", "1000", "10000"], ans: "1000" },
-                { q: "२. 1 लिटर = ________ मिलिलिटर", opts: ["10", "100", "1000", "10000"], ans: "1000" }
-            ],
-            fill: [
-                { q: "१. अर्धा किलोग्रॅम = ________ ग्रॅम.", ans: "500" },
-                { q: "२. 1 क्विंटल = ________ किलोग्रॅम.", ans: "100" }
-            ],
-            solve: [
-                { q: "१. बेरीज करा: 4 किलोग्रॅम 250 ग्रॅम आणि 12 किलोग्रॅम 355 ग्रॅम.", ans: "16 किलोग्रॅम 605 ग्रॅम" },
-                { q: "२. 4 किलोलीटर द्रवाचे लिटरमध्ये रूपांतर करा.", ans: "4000 लिटर" }
-            ],
-            long: [
-                { q: "१. एका पोत्यात 20 किलोग्रॅम रवा भरलेला आहे. तर 140 किलोग्रॅम रव्यासाठी किती पिशव्या लागतील ?", ans: "7 पिशव्या" }
-            ]
-        },
-        "17": {
-            title: "वेळ",
-            mcq: [
-                { q: "१. एका मिनिटात किती सेकंद असतात ?", opts: ["30", "60", "90", "120"], ans: "60" },
-                { q: "२. एका वर्षात किती महिने असतात?", opts: ["10", "11", "12", "15"], ans: "12" }
-            ],
-            fill: [
-                { q: "१. सकाळी 7 ते दुपारी 2 पर्यंत किती तास असतात ?", ans: "7 तास" },
-                { q: "२. 90 मिनिटे म्हणजे किती तास आणि मिनिटे ?", ans: "1 तास 30 मिनिटे" }
-            ],
-            solve: [
-                { q: "१. बेरीज करा: 4 तास 40 मिनिटे आणि 6 तास 30 मिनिटे.]]", ans: "11 तास 10 मिनिटे" },
-                { q: "२. 1 तास 40 मिनिटे फक्त सेकंदात मोजा.", ans: "6000 सेकंद" }
-            ],
-            long: [
-                { q: "१. श्याम सकाळी 9:00 वाजता ऑफिसला येतो आणि 8 तास ऑफिसमध्ये काम करतो. तर तो संध्याकाळी किती वाजता ऑफिसमधून निघतो?", ans: "संध्याकाळी 5:00 वाजता" }
-            ]
-        },
-        "18": {
-            title: "सममितीय आकृत्या",
-            mcq: [
-                { q: "१. सममितीय आकृत्यांना काय काढता येतो?", opts: ["त्रिज्या", "सममिती अक्ष", "केंद", "व्यास"], ans: "सममिती अक्ष" },
-                { q: "२. इंग्रजीतील M हे अक्षर सममितीय आहे का?", opts: ["होय", "नाही", "सांगता येत नाही", "कधी कधी"], ans: "होय" }
-            ],
-            fill: [
-                { q: "१. आयताला किती सममिती अक्ष असतात?", ans: "2" },
-                { q: "२. चौरसाला किती सममिती अक्ष असतात?", ans: "4" }
-            ],
-            solve: [
-                { q: "१. 1/2 गोल फिरवील्यानंतर पूर्वीसारख्याच दिसणाऱ्या 2 आकृत्यांची नावे सांगा.", ans: "आयत, वर्तुळ" },
-                { q: "२. कोणतेही २ सममितीय आकारांची उदाहरणे द्या.", ans: "फुलपाखरू, चौरस" }
-            ],
-            long: [
-                { q: "१. इंग्रजीतील कोणत्या मोठ्या अक्षरांना 1/2 वळण दिल्यावर आकार बदलत नाही?", ans: "H, I, O, X" }
-            ]
-        },
-        "19": {
-            title: "त्रिमितीय आकृत्या",
-            mcq: [
-                { q: "१. घनाच्या पृष्ठभागांची संख्या किती असते?", opts: ["4", "6", "8", "12"], ans: "6" },
-                { q: "२. वृत्तचितीच्या पृष्ठांची संख्या किती असते?", opts: ["1", "2", "3", "4"], ans: "3" }
-            ],
-            fill: [
-                { q: "१. घनायताला ________ कडा असतात.", ans: "12" },
-                { q: "२. शंकूच्या शिरोबिंदूंची संख्या ________ आहे.", ans: "1" }
-            ],
-            solve: [
-                { q: "१. घनायताची दोन उदाहरणे द्या.", ans: "वीट, पुस्तक (किंवा पेटी)" },
-                { q: "२. वृत्तचितीची दोन उदाहरणे द्या.", ans: "पाईप, डबा" }
-            ],
-            long: [
-                { q: "१. वृत्तचितीतील समतल आणि वक्राकार पृष्ठभागांची संख्या सांगा.", ans: "2 समतल पृष्ठभाग आणि 1 वक्राकार पृष्ठभाग" }
-            ]
-        },
-        "20": {
-            title: "आकृतीबंध",
-            mcq: [
-                { q: "१. आकृतीबंध पूर्ण करा: 1, 3, 6, 10, ____", opts: ["12", "14", "15", "16"], ans: "15" },
-                { q: "२. वर्ग संख्या आकृतीबंध पूर्ण करा: 1, 4, 9, 16, ____", opts: ["20", "24", "25", "36"], ans: "25" }
-            ],
-            fill: [
-                { q: "१. 30, 35, 40, ________", ans: "45" },
-                { q: "२. 21, 20, 19, ________", ans: "18" }
-            ],
-            solve: [
-                { q: "१. पहिल्या चार त्रिकोणी संख्या लिहा.", ans: "1, 3, 6, 10" },
-                { q: "२. पहिल्या चार वर्ग संख्या लिहा.", ans: "1, 4, 9, 16" }
-            ],
-            long: [
-                { q: "१. खाली दिलेल्या वर्ग संख्यांना क्रमवार विषम संख्यांच्या बेरजेच्या स्वरूपात व्यक्त करा: 4, 9", ans: "4 = 1+3  आणि  9 = 1+3+5" }
-            ]
-        }
-    };
+/* Crisp child-friendly inline SVGs for Class 2 Picture-Based Questions */
+var SVGS={
+  sun:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><circle cx="45" cy="35" r="16" fill="#facc15" stroke="#ca8a04" stroke-width="2"/><g stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"><line x1="45" y1="7" x2="45" y2="15"/><line x1="45" y1="55" x2="45" y2="63"/><line x1="17" y1="35" x2="25" y2="35"/><line x1="65" y1="35" x2="73" y2="35"/><line x1="25" y1="15" x2="31" y2="21"/><line x1="59" y1="49" x2="65" y2="55"/><line x1="65" y1="15" x2="59" y2="21"/><line x1="31" y1="49" x2="25" y2="55"/></g></svg>',
+  moon:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="6" width="78" height="58" rx="8" fill="#1e293b"/><path d="M52 16 A20 20 0 1 0 52 54 A15 15 0 1 1 52 16 Z" fill="#fef08a"/><circle cx="66" cy="22" r="2.2" fill="#fff"/><circle cx="24" cy="20" r="1.8" fill="#fff"/><circle cx="70" cy="44" r="2" fill="#fff"/></svg>',
+  flower:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><line x1="45" y1="38" x2="45" y2="64" stroke="#16a34a" stroke-width="3"/><circle cx="45" cy="18" r="9" fill="#ef4444"/><circle cx="45" cy="38" r="9" fill="#ef4444"/><circle cx="35" cy="28" r="9" fill="#f87171"/><circle cx="55" cy="28" r="9" fill="#f87171"/><circle cx="45" cy="28" r="6.5" fill="#facc15"/></svg>',
+  tree:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><rect x="40" y="38" width="10" height="24" rx="2" fill="#78350f"/><circle cx="45" cy="24" r="16" fill="#22c55e"/><circle cx="33" cy="31" r="12" fill="#16a34a"/><circle cx="57" cy="31" r="12" fill="#16a34a"/><line x1="16" y1="62" x2="74" y2="62" stroke="#15803d" stroke-width="2.5"/></svg>',
+  bag:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><path d="M35 16 A10 10 0 0 1 55 16" fill="none" stroke="#1e3a8a" stroke-width="3"/><rect x="24" y="18" width="42" height="42" rx="8" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/><rect x="30" y="36" width="30" height="18" rx="4" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/><line x1="24" y1="30" x2="66" y2="30" stroke="#1d4ed8" stroke-width="2"/></svg>',
+  doll:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><circle cx="45" cy="20" r="11" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><circle cx="41" cy="18" r="1.6" fill="#0f172a"/><circle cx="49" cy="18" r="1.6" fill="#0f172a"/><path d="M41 23 Q45 27 49 23" fill="none" stroke="#b91c1c" stroke-width="1.5"/><polygon points="34,31 56,31 64,56 26,56" fill="#ec4899" stroke="#9d174d" stroke-width="1.8"/><line x1="38" y1="56" x2="38" y2="65" stroke="#92400e" stroke-width="2.5"/><line x1="52" y1="56" x2="52" y2="65" stroke="#92400e" stroke-width="2.5"/></svg>',
+  rabbit:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><ellipse cx="38" cy="18" rx="4" ry="12" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/><ellipse cx="48" cy="18" rx="4" ry="12" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/><circle cx="43" cy="34" r="11" fill="#fff" stroke="#475569" stroke-width="1.8"/><ellipse cx="52" cy="50" rx="16" ry="11" fill="#fff" stroke="#475569" stroke-width="1.8"/><circle cx="39" cy="32" r="2" fill="#0f172a"/><circle cx="68" cy="48" r="4" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/></svg>',
+  stone:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="42" width="74" height="20" fill="#cbd5e1"/><path d="M26 52 Q30 28 48 30 Q66 32 64 52 Z" fill="#64748b" stroke="#334155" stroke-width="2"/></svg>',
+  flag:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><rect x="12" y="6" width="4" height="60" fill="#78350f"/><rect x="16" y="8" width="58" height="12" fill="#f97316"/><rect x="16" y="20" width="58" height="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.6"/><rect x="16" y="32" width="58" height="12" fill="#16a34a"/><circle cx="45" cy="26" r="5" fill="none" stroke="#1d4ed8" stroke-width="1.3"/></svg>',
+  balloon:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><ellipse cx="34" cy="26" rx="12" ry="15" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><ellipse cx="56" cy="28" rx="12" ry="15" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.5"/><line x1="34" y1="41" x2="45" y2="62" stroke="#475569" stroke-width="1.5"/><line x1="56" y1="43" x2="45" y2="62" stroke="#475569" stroke-width="1.5"/></svg>',
+  fish:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><ellipse cx="42" cy="35" rx="22" ry="13" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/><polygon points="63,35 80,22 80,48" fill="#0284c7"/><circle cx="29" cy="32" r="2.5" fill="#0f172a"/></svg>',
+  turtle:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><path d="M22 46 A22 20 0 0 1 66 46 Z" fill="#15803d" stroke="#14532d" stroke-width="2"/><circle cx="72" cy="40" r="6" fill="#4ade80" stroke="#166534" stroke-width="1.5"/><rect x="28" y="46" width="7" height="10" rx="2" fill="#4ade80"/><rect x="53" y="46" width="7" height="10" rx="2" fill="#4ade80"/></svg>',
+  mango:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><path d="M46 14 C64 14 68 38 56 54 C46 65 26 60 26 42 C26 24 34 14 46 14 Z" fill="#facc15" stroke="#ca8a04" stroke-width="2"/><path d="M46 14 Q56 6 64 12 Q55 18 46 14 Z" fill="#16a34a"/></svg>',
+  bird:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><ellipse cx="45" cy="40" rx="18" ry="12" fill="#92400e"/><circle cx="30" cy="30" r="8" fill="#b45309"/><polygon points="22,30 14,33 22,35" fill="#f59e0b"/><path d="M44 34 Q58 14 70 28 Q58 38 44 34 Z" fill="#78350f"/></svg>',
+  train:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><rect x="12" y="24" width="66" height="24" rx="4" fill="#ef4444" stroke="#991b1b" stroke-width="2"/><rect x="18" y="29" width="12" height="10" fill="#e0f2fe"/><rect x="36" y="29" width="12" height="10" fill="#e0f2fe"/><rect x="54" y="29" width="16" height="10" fill="#e0f2fe"/><circle cx="24" cy="52" r="6" fill="#1e293b"/><circle cx="45" cy="52" r="6" fill="#1e293b"/><circle cx="66" cy="52" r="6" fill="#1e293b"/></svg>',
+  drum:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><ellipse cx="45" cy="35" rx="26" ry="16" fill="#d97706" stroke="#78350f" stroke-width="2"/><ellipse cx="21" cy="35" rx="5" ry="14" fill="#fef3c7" stroke="#78350f" stroke-width="1.8"/><ellipse cx="69" cy="35" rx="5" ry="14" fill="#fef3c7" stroke="#78350f" stroke-width="1.8"/><line x1="25" y1="22" x2="65" y2="48" stroke="#fef3c7" stroke-width="1.5"/><line x1="25" y1="48" x2="65" y2="22" stroke="#fef3c7" stroke-width="1.5"/></svg>',
+  kite:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><polygon points="45,8 68,30 45,52 22,30" fill="#ec4899" stroke="#9d174d" stroke-width="2"/><line x1="45" y1="8" x2="45" y2="52" stroke="#fff" stroke-width="1.5"/><line x1="22" y1="30" x2="68" y2="30" stroke="#fff" stroke-width="1.5"/><path d="M45 52 Q52 58 42 64" fill="none" stroke="#9d174d" stroke-width="2"/></svg>',
+  bus:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><rect x="12" y="20" width="66" height="28" rx="5" fill="#f59e0b" stroke="#92400e" stroke-width="2"/><rect x="18" y="25" width="14" height="11" fill="#e0f2fe"/><rect x="37" y="25" width="14" height="11" fill="#e0f2fe"/><rect x="56" y="25" width="16" height="11" fill="#e0f2fe"/><circle cx="26" cy="52" r="6.5" fill="#1e293b"/><circle cx="64" cy="52" r="6.5" fill="#1e293b"/></svg>',
+  plane:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><ellipse cx="46" cy="36" rx="28" ry="8" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/><polygon points="38,30 50,10 56,30" fill="#0284c7"/><polygon points="38,42 50,58 56,42" fill="#0284c7"/><polygon points="68,32 78,22 76,36" fill="#0369a1"/></svg>',
+  cycle:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="48" r="13" fill="none" stroke="#1e293b" stroke-width="2.5"/><circle cx="66" cy="48" r="13" fill="none" stroke="#1e293b" stroke-width="2.5"/><polyline points="24,48 42,30 62,30 66,48" fill="none" stroke="#dc2626" stroke-width="2.5"/><line x1="42" y1="30" x2="46" y2="48" stroke="#dc2626" stroke-width="2.5"/></svg>',
+  brush:'<svg viewBox="0 0 90 70" width="84" height="66" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="34" width="68" height="8" rx="4" fill="#0ea5e9" stroke="#0369a1" stroke-width="1.5"/><rect x="56" y="22" width="20" height="12" rx="2" fill="#fff" stroke="#64748b" stroke-width="1.5"/><line x1="61" y1="22" x2="61" y2="34" stroke="#94a3b8"/><line x1="66" y1="22" x2="66" y2="34" stroke="#94a3b8"/><line x1="71" y1="22" x2="71" y2="34" stroke="#94a3b8"/></svg>'
+};
 
-    function generatePaper() {
-        var school = escapeHtml(document.getElementById("sg5School").value.trim() || "शाळेचे नाव");
-        var chapterId = document.getElementById("sg5Chapter").value;
-        var chapterData = DB[chapterId];
-        
-        var d = new Date();
-        var dateStr = d.toLocaleDateString('mr-IN');
+var DB={
+"1":{
+  sem:"s1", title:"प्रार्थना (कविता)",
+  mcq:[
+    ["'चंद्र' या शब्दाचा समानार्थी शब्द कोणता?",["रवी","शशी","सुमन","वृक्ष"],"B) शशी"],
+    ["'सूर्य' या शब्दाचा समानार्थी शब्द कोणता?",["सागर","डोंगर","रवी","पाखरे"],"C) रवी"],
+    ["'फूल' या शब्दाचा समानार्थी शब्द कोणता?",["सुमन","शशी","वृक्ष","देव"],"A) सुमन"],
+    ["'जहाज' कोठे चालते?",["आकाशात","पाण्यात","रस्त्यावर","झाडावर"],"B) पाण्यात"],
+    ["'नयन' या शब्दाचा अर्थ कोणता?",["हात","पाय","डोळा","कान"],"C) डोळा"]
+  ],
+  fill:[
+    ["अजाण आम्ही तुझी ________ तू सर्वांचा पिता.","लेकरे"],
+    ["प्रेमाने तुज नमितो गातो तुझ्या ________ कथा.","गुणांच्या"],
+    ["अनेक नावे तुला तुझी रे दाही ________ घर.","दिशा"],
+    ["करिशी देवा सारखीच तू ________ सगळ्यांवर.","माया"],
+    ["खूप शिकावे काम करावे ________ धरावे मनी.","प्रेम"]
+  ],
+  tf:[
+    ["चूक की बरोबर ते लिहा : आम्हा सर्वांचा पिता देव आहे.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : देव सर्वांवर सारखी माया करत नाही.","चूक."],
+    ["चूक की बरोबर ते लिहा : आपण देवाला नमन करावे.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : आपण कमी शिकले पाहिजे.","चूक."],
+    ["चूक की बरोबर ते लिहा : आपण मनामध्ये प्रेम ठेवावे.","बरोबर."]
+  ],
+  gram:[
+    ["योग्य अक्षर घालून शब्द पूर्ण करा : स _ स (क, च, म) – अर्थ: पौष्टिक आहार.","सकस"],
+    ["योग्य अक्षर घालून शब्द पूर्ण करा : न _ न (स, म, ल) – अर्थ: नमस्कार.","नमन"],
+    ["योग्य अक्षर घालून शब्द पूर्ण करा : म _ म (श, ल, क) – अर्थ: जखमेवरचे औषध.","मलम"],
+    ["जोडशब्द पूर्ण करा : (1) फुले – ________  (2) घर – ________","(1) फुले – फळे  (2) घर – दार"],
+    ["जोडशब्द पूर्ण करा : (1) पाला – ________  (2) हसत – ________","(1) पाला – पाचोळा  (2) हसत – खेळत"]
+  ],
+  pic:[
+    {svg:"sun", q:"चित्र पाहून योग्य नाव लिहा : (रवी / शशी / सुमन)", ans:"रवी (सूर्य)"},
+    {svg:"flower", q:"चित्र पाहून योग्य नाव लिहा : (डोंगर / सुमन / सागर)", ans:"सुमन (फूल)"}
+  ],
+  m2:[
+    ["आम्ही कोणाची लेकरे आहोत?","आम्ही देवाची लेकरे आहोत."],
+    ["देव सगळ्यांवर कशी माया करतो?","देव सगळ्यांवर सारखी माया करतो."],
+    ["सर्वांचा पिता कोण आहे?","सर्वांचा पिता देव आहे."],
+    ["देवाचे घर कोठे आहे?","दाही दिशा हे देवाचे घर आहे."]
+  ]
+},
+"2":{
+  sem:"s1", title:"वृक्षप्रेम",
+  mcq:[
+    ["जग्गूचे वडील थोड्या वेळाने कोठे आले?",["दुकानात","शाळेत","वाड्यात","बागेत"],"D) बागेत"],
+    ["जग्गूने कशाचा नाश केला?",["कपड्यांचा","पुस्तकांचा","रोपांचा","वह्यांचा"],"C) रोपांचा"],
+    ["जग्गूने कोणत्या फुलाची फांदी लावली?",["गुलाबाची","जास्वंदीची","जाईची","मोगऱ्याची"],"B) जास्वंदीची"],
+    ["मुलांनी झाडाच्या काय तोडल्या?",["फुले","पाने","फळे","फांद्या"],"D) फांद्या"],
+    ["जग्गूला त्याच्या चुकीची काय झाली?",["जाणीव","विस्मृती","आठवण","माहिती"],"A) जाणीव"]
+  ],
+  fill:[
+    ["जग्गूने ________ फांदी खड्ड्यात लावली.","जास्वंदीची"],
+    ["झाडे लावा, झाडे ________.","जगवा"],
+    ["जास्वंदीच्या फांदीला नवीन ________ फुटली.","पालवी"],
+    ["जग्गू रोज जास्वंदीच्या फांदीला ________ घालत असे.","पाणी"],
+    ["वडिलांनी जग्गूला ________ दिली.","शाबासकी"]
+  ],
+  tf:[
+    ["चूक की बरोबर ते लिहा : झाडांना जीव नसतो.","चूक."],
+    ["चूक की बरोबर ते लिहा : जग्गूने जास्वंदीची फांदी खड्ड्यात लावली.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : जग्गूने फणसाचे रोप लावले.","चूक."],
+    ["चूक की बरोबर ते लिहा : जग्गूने केलेली चूक सुधारली.","बरोबर."],
+    ["जोडी जुळवा : (1) पालवी  (2) जास्वंदी","(1) नवीन पाने  (2) फुले"]
+  ],
+  gram:[
+    ["शब्द जसेच्या तसे पाहून लिहा : (1) निसर्ग  (2) जास्वंदी","(1) निसर्ग  (2) जास्वंदी"],
+    ["शब्द जसेच्या तसे पाहून लिहा : (1) आदर्श  (2) निश्चय","(1) आदर्श  (2) निश्चय"],
+    ["कोण कोणास म्हणाले? : 'बाबा! मला क्षमा करा.'","जग्गू आपल्या वडिलांना म्हणाला."],
+    ["कोण कोणास म्हणाले? : 'जग्गू, रोपांचा नाश कोणी केला?'","जग्गूचे वडील जग्गूला म्हणाले."],
+    ["तुला आवडणाऱ्या दोन फळांची नावे लिहा.","आंबा, केळी (किंवा सफरचंद, पेरू)."]
+  ],
+  pic:[
+    {svg:"tree", q:"चित्र पाहून झाडाचा एक उपयोग लिहा.", ans:"झाडे आपल्याला फळे, फुले व थंडगार सावली देतात."},
+    {svg:"flower", q:"चित्र पाहून दोन फुलांची नावे लिहा.", ans:"जास्वंद, गुलाब, मोगरा, झेंडू (कोणतीही दोन)."}
+  ],
+  m2:[
+    ["जग्गूने कोणता निश्चय केला?","आपण सुद्धा एक फुलाचे रोप लावायचे, असा निश्चय जग्गूने केला."],
+    ["जग्गूच्या वडिलांना वाईट का वाटले?","बागेतील रोपांची झालेली दुर्दशा पाहून जग्गूच्या वडिलांना वाईट वाटले."],
+    ["झाडांवर घरटे बांधणाऱ्या दोन पक्ष्यांची नावे लिहा.","चिमणी, कावळा, पोपट."],
+    ["बागेत गेल्यावर मुलांनी काय करू नये?","बागेत झाडांच्या फांद्या व फुले तोडू नयेत आणि रोपांचा नाश करू नये."]
+  ]
+},
+"3":{
+  sem:"s1", title:"बाहुलीची शाळा (कविता)",
+  mcq:[
+    ["कोणाचे नाव शाळेत घालायचे आहे?",["ताईचे","आईचे","बाहुलीचे","आजीचे"],"C) बाहुलीचे"],
+    ["बाहुलीला गणवेश कोण शिवून देणार आहे?",["ताई","बाई","आई","माई"],"C) आई"],
+    ["शाळेत जेवणासाठी काय मिळणार आहे?",["पोळी-भाजी","भात","वरण-भात","लाडू"],"C) वरण-भात"],
+    ["ठरविलेला एकसारखा पोशाख म्हणजे काय?",["गणवेश","साडी","फ्रॉक","शर्ट"],"A) गणवेश"],
+    ["शालोपयोगी सामान घातलेली पिशवी म्हणजे काय?",["पिशवी","गोणी","दप्तर","पाकीट"],"C) दप्तर"]
+  ],
+  fill:[
+    ["घरा ________ देऊळ आहे. (वर / जवळ)","जवळ"],
+    ["बागे ________ गुलाबाचे झाड आहे. (मध्ये / वर)","मध्ये"],
+    ["झाडा ________ पेरू आहे. (आत / वर)","वर"],
+    ["मी आई ________ बाजारात जाईन. (बरोबर / आत)","बरोबर"],
+    ["नारळाच्या ________ पाणी आहे. (जवळ / आत)","आत"]
+  ],
+  tf:[
+    ["चूक की बरोबर ते लिहा : शाळेत गणवेश घालून जावे.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : वर्गात दंगा करावा.","चूक."],
+    ["चूक की बरोबर ते लिहा : गुरुजनांचा नेहमी आदर ठेवावा.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : मित्रांशी भांडण करावे.","चूक."],
+    ["चूक की बरोबर ते लिहा : दररोज शाळेत नियमितपणे जावे.","बरोबर."]
+  ],
+  gram:[
+    ["जोडी जुळवा : (1) डॉक्टर  (2) शिंपी","(1) इंजेक्शन  (2) कात्री, दोरा"],
+    ["जोडी जुळवा : (1) शेतकरी  (2) सुतार","(1) नांगर  (2) करवत"],
+    ["जोडी जुळवा : (1) शिक्षक  (2) कुंभार","(1) खडू, फळा  (2) मातीचे मडके / चाक"],
+    ["कंपास पेटीत ठेवणाऱ्या दोन वस्तूंची नावे लिहा.","पेन्सिल, खोडरबर (किंवा पट्टी, शार्पनर)."],
+    ["डब्यात आणणाऱ्या दोन पदार्थांची नावे लिहा.","पोळी-भाजी, फळे (किंवा बिस्किटे)."]
+  ],
+  pic:[
+    {svg:"doll", q:"चित्र ओळखा. कवितेत कोणाचे नाव शाळेत घालायचे आहे?", ans:"ही बाहुली आहे. कवितेत बाहुलीचे नाव शाळेत घालायचे आहे."},
+    {svg:"bag", q:"चित्रातील वस्तूचे नाव लिहा. यात तुम्ही काय ठेवता?", ans:"हे दप्तर आहे. दप्तरात पुस्तके, वह्या व कंपास पेटी ठेवतात."}
+  ],
+  m2:[
+    ["शाळेला जाण्यासाठी लागणाऱ्या दोन वस्तूंची नावे लिहा.","दप्तर, गणवेश, पुस्तके, पाण्याची बाटली (कोणत्याही दोन)."],
+    ["कवितेनुसार शाळेत मिळणाऱ्या दोन वस्तू कोणत्या?","पुस्तके आणि वरण-भात."],
+    ["तू शाळेत खेळत असलेल्या दोन खेळांची नावे लिहा.","खो-खो, लपंडाव, पकडापकडी, लंगडी (कोणतेही दोन)."],
+    ["कवितेची ओळ पूर्ण करा : 'बाहुलीचे नाव आई ________ / मीच घेऊन जाईन तिला ________.'","घालूया का शाळेत? / शाळेच्या वेळेत."]
+  ]
+},
+"4":{
+  sem:"s1", title:"ससलू वाट चुकला",
+  mcq:[
+    ["सशाचे नाव काय होते?",["बबलू","अबलू","ससलू","डबलू"],"C) ससलू"],
+    ["कोणत्या झाडावर माकडांचा कळप राहत होता?",["आंब्याच्या","वडाच्या","पिंपळाच्या","फणसाच्या"],"B) वडाच्या"],
+    ["माकडाच्या पिल्लाचे नाव काय होते?",["अबलू","जबलू","ससलू","डबलू"],"A) अबलू"],
+    ["ताडोबाच्या जंगलात ससा कोठे राहत होता?",["ससेवाडीत","माकडवाडीत","मोरवाडीत","गावात"],"A) ससेवाडीत"],
+    ["सशाच्या वडिलांचे नाव काय होते?",["डबलू","अबलू","ससलू","बबलू"],"D) बबलू"]
+  ],
+  fill:[
+    ["ससलू ________ चा फार लाडका होता.","आई"],
+    ["ससलूला घरी ________ ने पोहोचवले.","माकडदादा"],
+    ["सरपटत सरपटत चालणारा प्राणी ________ आहे.","साप (किंवा पाल)"],
+    ["टुणुक टुणुक उड्या मारणारा प्राणी ________ आहे.","ससा (किंवा बेडूक)"],
+    ["डुलत डुलत चालणारा प्राणी ________ आहे.","हत्ती"]
+  ],
+  tf:[
+    ["चूक की बरोबर ते लिहा : ससलू आईचा फार लाडका होता.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : ससलू शाळेची वाट चुकला.","चूक (घराची वाट चुकला)."],
+    ["चूक की बरोबर ते लिहा : गाईने ससलूला घरी पोहोचवले.","चूक (माकडदादाने पोहोचवले)."],
+    ["चूक की बरोबर ते लिहा : ससलूला पाहून त्याच्या आईला फार आनंद झाला.","बरोबर."],
+    ["कोण म्हणाले? : 'माझे बाबा तुला तुझ्या घरी पोहोचवतील.'","अबलू (माकडाचे पिल्लू) म्हणाले."]
+  ],
+  gram:[
+    ["अनेकवचन लिहा : (1) ससा  (2) माकड","(1) ससे  (2) माकडे"],
+    ["अनेकवचन लिहा : (1) गाय  (2) म्हैस","(1) गाई  (2) म्हशी"],
+    ["अनेकवचन लिहा : (1) माशी  (2) हरीण","(1) माशा  (2) हरणे"],
+    ["दोन पाळीव प्राण्यांची नावे लिहा.","गाय, कुत्रा (किंवा मांजर, म्हैस)."],
+    ["दोन जंगली प्राण्यांची नावे लिहा.","वाघ, सिंह (किंवा हत्ती, हरीण)."]
+  ],
+  pic:[
+    {svg:"rabbit", q:"चित्रातील प्राण्याचे नाव व त्याचे आवडते अन्न लिहा.", ans:"ससा. त्याचे आवडते अन्न गवत व गाजर आहे."},
+    {svg:"tree", q:"चित्रातील झाडावर कोणता प्राणी व कोणते दोन पक्षी राहतात?", ans:"झाडावर माकड आणि चिमणी, कावळा, पोपट हे पक्षी राहतात."}
+  ],
+  m2:[
+    ["ससलू का रडायला लागला?","ससलू घराची वाट चुकला आणि त्याला आईची आठवण आली म्हणून तो रडायला लागला."],
+    ["ससलूला घरी कोणी पोहोचविले?","माकडदादाने ससलूला त्याच्या घरी पोहोचविले."],
+    ["ससलूच्या आईने माकडदादाला काय दिले?","कोबी, गाजर आणि पालकाची पाने दिली."],
+    ["उड्या मारत चालणाऱ्या दोन प्राण्यांची नावे लिहा.","ससा आणि बेडूक."]
+  ]
+},
+"5":{
+  sem:"s1", title:"गौरव",
+  mcq:[
+    ["राजा प्रजेवर खूप ________ करायचा.",["प्रेम","अन्याय","अत्याचार","दुर्लक्ष"],"A) प्रेम"],
+    ["राजा एका ________ मागे लपून बसला.",["घरा","देवळा","शाळे","झाडा"],"D) झाडा"],
+    ["शेतकरी ________ घेऊन त्याच वाटेने चालला होता.",["घोडागाडी","बैलजोडी","कारगाडी","टांगागाडी"],"B) बैलजोडी"],
+    ["रस्त्याच्या मधोमध एक ________ जमिनीत रुतला होता.",["खड्डा","दगड","खांब","झाड"],"B) दगड"],
+    ["दुसऱ्या दिवशी राजा कोठे आला?",["पाठशाळेत","मंदिरात","शेतात","बागेत"],"A) पाठशाळेत"]
+  ],
+  fill:[
+    ["म्हातारा डोक्यावर ________ टोपली घेऊन आला.","फळांची"],
+    ["आजोबांना ________ ने मदत केली.","मुला (विद्यार्थ्या)"],
+    ["बैलगाडी चालविणाऱ्याला ________ म्हणतात.","गाडीवान"],
+    ["विमान चालविणाऱ्याला ________ म्हणतात.","वैमानिक"],
+    ["टांगा चालविणाऱ्याला ________ म्हणतात.","टांगेवाला"]
+  ],
+  tf:[
+    ["जोडी जुळवा : (1) राजा  (2) विद्यार्थी","(1) दयाळू  (2) मदतगार"],
+    ["जोडी जुळवा : (1) शेतकरी  (2) घोडेस्वार","(1) बैलजोडी  (2) उद्धट"],
+    ["कोण कोणते काम करतो? : (1) शेतकरी  (2) डॉक्टर","(1) शेती करतो  (2) रुग्णांवर उपचार करतो"],
+    ["कोण कोणते काम करतो? : (1) सैनिक  (2) शिंपी","(1) देशाचे रक्षण करतो  (2) कपडे शिवतो"],
+    ["कोण कोणते काम करतो? : (1) शिक्षक  (2) गवळी","(1) मुलांना शिकवतो  (2) दूध काढतो व विकतो"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) बाहेर  (2) पुढे","(1) आत  (2) मागे"],
+    ["विरुद्धार्थी शब्द लिहा : (1) खाली  (2) उठणे","(1) वर  (2) बसणे"],
+    ["अशुद्ध शब्द शुद्ध करून लिहा : (1) बक्षस  (2) गोरव","(1) बक्षीस  (2) गौरव"],
+    ["अक्षरांचा योग्य क्रम लावून वाहन ओळखा : (1) यल कसा  (2) मा न वि","(1) सायकल  (2) विमान"],
+    ["अक्षरात लपलेले दोन शब्द लिहा : 'राजारामनगर'","राजा, राम, नगर, मन (कोणतेही दोन)."]
+  ],
+  pic:[
+    {svg:"stone", q:"चित्रातील दगड रस्त्याच्या मधोमध पडला होता. तो बाजूला कोणी केला?", ans:"शाळकरी मुलाने (विद्यार्थ्याने) रस्त्याच्या मधोमध असलेला दगड बाजूला काढला."},
+    {svg:"plane", q:"चित्रातील वाहन ओळखा आणि ते चालविणाऱ्याला काय म्हणतात ते लिहा.", ans:"हे विमान आहे. विमान चालविणाऱ्याला 'वैमानिक' म्हणतात."}
+  ],
+  m2:[
+    ["राजाचा स्वभाव कसा होता?","राजा प्रजेवर प्रेम करणारा, दयाळू आणि न्यायप्रिय होता."],
+    ["त्या रस्त्यावरून कोण कोण निघून गेले?","एक शेतकरी आणि एक घोडेस्वार निघून गेले."],
+    ["विद्यार्थ्याने आजोबांना कशी मदत केली?","विद्यार्थ्याने आजोबांना उठवले आणि त्यांची विखुरलेली फळे टोपलीत भरून दिली."],
+    ["सार्वजनिक नळ सुरू असून पाणी वाया जात असल्यास तू काय करशील?","मी लगेच तो नळ बंद करेन."]
+  ]
+},
+"6":{
+  sem:"s1", title:"आपला राष्ट्रध्वज",
+  mcq:[
+    ["राष्ट्रध्वजात किती रंग आहेत?",["दोन","तीन","चार","पाच"],"B) तीन"],
+    ["आपल्या राष्ट्रध्वजाला काय म्हणतात?",["एकरंगी","बहुरंगी","तिरंगी","सप्तरंगी"],"C) तिरंगी"],
+    ["राष्ट्रध्वजातील केशरी रंग कोणत्या बाजूला असतो?",["वरच्या","मधल्या","खालच्या","डाव्या"],"A) वरच्या"],
+    ["राष्ट्रध्वजातील हिरवा रंग कोणत्या बाजूला असतो?",["वरच्या","मधल्या","खालच्या","उजव्या"],"C) खालच्या"],
+    ["राष्ट्रध्वजातील अशोक चक्राचा रंग कोणता आहे?",["काळा","निळा","केशरी","पांढरा"],"B) निळा"]
+  ],
+  fill:[
+    ["राष्ट्रध्वजातील ________ रंग मधल्या बाजूला असतो.","पांढरा"],
+    ["प्राणाहूनही प्रिय असे हा आम्हा ________ झेंडा.","तिरंगी"],
+    ["प्रगती नाही ________ वाचूनी, जाणून घ्यावे चक्रामधुनी.","गती"],
+    ["पांढऱ्या पट्ट्यावर ________ आरे असलेले अशोकचक्र आहे.","24"],
+    ["आपल्या देशाचे नाव ________ आहे.","भारत"]
+  ],
+  tf:[
+    ["चूक की बरोबर ते लिहा : राष्ट्रध्वज आपल्याला प्राणाहूनही प्रिय आहे.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : 15 ऑगस्ट हा प्रजासत्ताक दिन आहे.","चूक (15 ऑगस्ट हा स्वातंत्र्य दिन आहे)."],
+    ["चूक की बरोबर ते लिहा : राष्ट्रध्वजात पांढरा रंग समृद्धीचे प्रतीक आहे.","चूक (पांढरा रंग शांतता व सत्याचे प्रतीक आहे)."],
+    ["चूक की बरोबर ते लिहा : तिरंगी झेंडा आपला राष्ट्रध्वज आहे.","बरोबर."],
+    ["जोडी जुळवा : (1) केशरी  (2) हिरवा","(1) शौर्य, त्याग  (2) समृद्धी"]
+  ],
+  gram:[
+    ["शब्द जसेच्या तसे पाहून लिहा : (1) राष्ट्रध्वज  (2) समृद्धीचे","(1) राष्ट्रध्वज  (2) समृद्धीचे"],
+    ["शब्द जसेच्या तसे पाहून लिहा : (1) शौर्य  (2) त्याग","(1) शौर्य  (2) त्याग"],
+    ["जोडी जुळवा : (1) पांढरा  (2) अशोक चक्र","(1) शांतता, सत्य  (2) प्रगती"],
+    ["शाळेत साजरे होणारे दोन कार्यक्रम लिहा.","शिक्षक दिन, बालदिन (किंवा क्रीडा स्पर्धा)."],
+    ["दोन राष्ट्रीय सणांची नावे लिहा.","स्वातंत्र्य दिन (15 ऑगस्ट) आणि प्रजासत्ताक दिन (26 जानेवारी)."]
+  ],
+  pic:[
+    {svg:"flag", q:"चित्रातील आपल्या राष्ट्रध्वजातील तीन रंगांची नावे वरून खाली क्रमाने लिहा.", ans:"1) केशरी  2) पांढरा  3) हिरवा."},
+    {svg:"flag", q:"राष्ट्रध्वजाच्या मधल्या पट्ट्यावर असलेल्या चक्राचे नाव काय?", ans:"अशोक चक्र (निळ्या रंगाचे)."}
+  ],
+  m2:[
+    ["राष्ट्रध्वजातील केशरी रंग कोणता बोध देतो?","केशरी रंग त्याग, शौर्य आणि क्रांतीचा बोध देतो."],
+    ["राष्ट्रध्वजातील पांढरा रंग कोणता बोध देतो?","पांढरा रंग शांतता आणि सत्याचा बोध देतो."],
+    ["राष्ट्रध्वजातील हिरवा रंग कोणता बोध देतो?","हिरवा रंग समृद्धीचा बोध देतो."],
+    ["शाळेत राष्ट्रध्वज कधी फडकावला जातो?","15 ऑगस्ट (स्वातंत्र्य दिन) आणि 26 जानेवारी (प्रजासत्ताक दिन) रोजी."]
+  ]
+},
+"7":{
+  sem:"s1", title:"आणि मिनी सुधारली",
+  mcq:[
+    ["मिनीने वडिलांच्या पाकिटातून किती रुपये घेतले?",["पाच","दहा","वीस","दोन"],"B) दहा"],
+    ["मिनीने त्या पैशांचे काय आणले?",["पुस्तके","फुगे","पेढे","फळे"],"B) फुगे"],
+    ["मिनीला आपली कोणती वस्तू दिसली नाही?",["दप्तर","बाहुली","पेन्सिल","चप्पल"],"B) बाहुली"],
+    ["मिनीची बाहुली कोणी नेली होती?",["काकूने","राणीने","ताईने","मावशीने"],"B) राणीने"],
+    ["दुसऱ्याची वस्तू कशी घ्यावी?",["चोरून","विचारून","लपवून","रागावून"],"B) विचारून"]
+  ],
+  fill:[
+    ["मिनीने आपल्या वडिलांच्या पाकिटातून ________ रुपये घेतले.","दहा"],
+    ["तू बाबांना ________ पैसे घ्यायला हवे होतेस.","विचारून"],
+    ["आईच्या बोलण्याचा मिनीवर ________ परिणाम झाला नाही.","फारसा"],
+    ["मिनीला आपली ________ दिसली नाही.","बाहुली"],
+    ["मिनी आता ________ आहे.","सुधारली"]
+  ],
+  tf:[
+    ["चूक की बरोबर ते लिहा : मिनीने आईच्या कपाटातून पैसे घेतले.","चूक (वडिलांच्या पाकिटातून घेतले)."],
+    ["चूक की बरोबर ते लिहा : मिनीने दहा रुपयांचे फुगे आणले.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : दुसऱ्याची वस्तू विचारूनच घ्यावी.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : मिनीची बाहुली काकूने नेली होती.","चूक (राणीने नेली होती)."],
+    ["चूक की बरोबर ते लिहा : आपण कधीही खोटे बोलू नये.","बरोबर."]
+  ],
+  gram:[
+    ["वचन बदला : (1) फुगा  (2) रुपया","(1) फुगे  (2) रुपये"],
+    ["वचन बदला : (1) बाहुली  (2) आंबा","(1) बाहुल्या  (2) आंबे"],
+    ["विरुद्धार्थी शब्द लिहा : (1) इकडे  (2) खाली","(1) तिकडे  (2) वर"],
+    ["विरुद्धार्थी शब्द लिहा : (1) खरे  (2) आज","(1) खोटे  (2) काल"],
+    ["कोण कोणास म्हणाले? : 'आता मी पुन्हा अशी चूक करणार नाही.'","मिनीने आईला म्हटले."]
+  ],
+  pic:[
+    {svg:"balloon", q:"चित्र ओळखा. मिनीने दहा रुपयांचे काय आणले होते?", ans:"हे फुगे आहेत. मिनीने दहा रुपयांचे फुगे आणले होते."},
+    {svg:"doll", q:"चित्रातील ही वस्तू न दिसल्यामुळे मिनी का रडू लागली?", ans:"ही बाहुली आहे. राणीने न विचारता बाहुली नेल्याने मिनी रडू लागली."}
+  ],
+  m2:[
+    ["मिनीने कोठून पैसे घेतले?","मिनीने वडिलांच्या पाकिटातून पैसे घेतले."],
+    ["मिनीने त्या पैशांचे काय आणले?","मिनीने त्या पैशांचे फुगे आणले."],
+    ["मिनी का रडू लागली?","आपली बाहुली दिसली नाही म्हणून मिनी रडू लागली."],
+    ["दुसऱ्याची वस्तू घेताना तू काय करशील?","दुसऱ्याची वस्तू घेताना मी त्यांना विचारूनच घेईन."]
+  ]
+},
+"8":{
+  sem:"s1", title:"आकाशातल्या चंद्रा",
+  mcq:[
+    ["'आकाश' म्हणजे काय?",["माती","आभाळ","पाणी","सृष्टी"],"B) आभाळ"],
+    ["पोहायला कोणाकडून शिकावे?",["पक्षी","मासा","उंट","माणूस"],"B) मासा"],
+    ["'जंगल' याला समानार्थी शब्द कोणता?",["अरण्य","पाणी","जमीन","घर"],"A) अरण्य"],
+    ["'समुद्र' याला समानार्थी शब्द कोणता?",["नदी","तळे","सागर","ओढा"],"C) सागर"],
+    ["मासा कोठे राहतो?",["जमिनीवर","पाण्यात","आकाशात","झाडावर"],"B) पाण्यात"]
+  ],
+  fill:[
+    ["चंद्र ________ असतो.","आकाशात"],
+    ["पोपट ________ शिकवतो.","बोलायला"],
+    ["माशाकडून ________ शिकावे.","पोहायला"],
+    ["मोराकडून ________ नाचायला शिकावे.","थुईथुई"],
+    ["वाचायला ________ शिकवते.","ताई"]
+  ],
+  tf:[
+    ["जोडी जुळवा : (1) चंद्र  (2) पोपट","(1) आकाश  (2) पेरू"],
+    ["जोडी जुळवा : (1) मासा  (2) मोर","(1) समुद्र  (2) जंगल"],
+    ["जोडी जुळवा : (1) ताई  (2) आकाश","(1) शाळा  (2) आभाळ"],
+    ["समानार्थी शब्द लिहा : (1) समुद्र  (2) शाळा","(1) सागर  (2) विद्यालय"],
+    ["समानार्थी शब्द लिहा : (1) जंगल  (2) आकाश","(1) अरण्य  (2) आभाळ"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) हसणे  (2) गोड","(1) रडणे  (2) कडू"],
+    ["विरुद्धार्थी शब्द लिहा : (1) नवीन  (2) काळा","(1) जुना  (2) गोरा / पांढरा"],
+    ["नमुन्याप्रमाणे लिहा (हसणे – हसायला) : (1) बोलणे  (2) पोहणे","(1) बोलायला  (2) पोहायला"],
+    ["नमुन्याप्रमाणे लिहा (हसणे – हसायला) : (1) नाचणे  (2) वाचणे","(1) नाचायला  (2) वाचायला"],
+    ["पेरू कोणत्या पक्ष्याला आवडतो?","पोपटाला."]
+  ],
+  pic:[
+    {svg:"moon", q:"चित्र ओळखा. हा कोठे दिसतो?", ans:"हा चंद्र आहे. चंद्र आकाशात दिसतो."},
+    {svg:"fish", q:"चित्र ओळखा. याच्याकडून कोणती कला शिकावी?", ans:"हा मासा आहे. माशाकडून पोहायला शिकावे."}
+  ],
+  m2:[
+    ["चंद्र कोठे असतो?","चंद्र आकाशात असतो."],
+    ["पोपट काय शिकवतो?","पोपट गोड बोलायला शिकवतो."],
+    ["पोहायला कोणाकडून शिकावे असे वाटते?","पोहायला माशाकडून शिकावे असे वाटते."],
+    ["वाचायला कोण शिकवते?","वाचायला ताई शिकवते."]
+  ]
+},
+"9":{
+  sem:"s1", title:"मित्रधर्म",
+  mcq:[
+    ["म्हशीच्या पिल्लास काय म्हणतात?",["पाडस","रेडकू","करडू","छावा"],"B) रेडकू"],
+    ["सिंहाच्या पिल्लास काय म्हणतात?",["रेडकू","करडू","छावा","वासरू"],"C) छावा"],
+    ["हरणीच्या पिल्लास काय म्हणतात?",["पाडस","वासरू","कोकरू","छावा"],"A) पाडस"],
+    ["गाईच्या पिल्लास काय म्हणतात?",["वासरू","पाडस","कोकरू","शिंगरू"],"A) वासरू"],
+    ["कोणाची पाठ कठीण होती?",["माकडाची","कासवाची","वाघाची","सशाची"],"B) कासवाची"]
+  ],
+  fill:[
+    ["कासव ________ मध्ये राहत होते.","तलावात"],
+    ["________ ची पाठ कठीण होती.","कासवा"],
+    ["________ ने झडप घालून कासवाला पकडले.","वाघा"],
+    ["कासवाला पाण्यात फेकण्यास ________ ने सांगितले.","माकडा"],
+    ["वाघाने कासवाच्या पाठीत ________ खुपसण्याचा प्रयत्न केला.","दात"]
+  ],
+  tf:[
+    ["कोण कोठे राहतो? : (1) माकड  (2) चिमणी","(1) झाडावर  (2) घरट्यात"],
+    ["कोण कोठे राहतो? : (1) मुंगी  (2) उंदीर","(1) वारुळात  (2) बिळात"],
+    ["कोण कोठे राहतो? : (1) माणूस  (2) कासव","(1) घरात  (2) तलावात"],
+    ["चूक की बरोबर ते लिहा : कासव आणि माकड चांगले मित्र होते.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : वाघाने कासवाला खाल्ले.","चूक (कासव पाण्यात पळून गेले)."]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) मऊ  (2) मित्र","(1) कठीण  (2) शत्रू"],
+    ["विरुद्धार्थी शब्द लिहा : (1) वर  (2) पकडणे","(1) खाली  (2) सोडणे"],
+    ["शब्दाचा अर्थ लिहा : (1) संथ  (2) लपणे","(1) सावकाश  (2) दडून बसणे"],
+    ["शब्दाचा अर्थ लिहा : 'ढोली' म्हणजे काय?","झाडाच्या बुंध्यातील पोकळ जागा."],
+    ["'का' अक्षराने सुरू होणारे दोन शब्द लिहा.","कासव, कावळा, काकडी, कापूस (कोणतेही दोन)."]
+  ],
+  pic:[
+    {svg:"turtle", q:"चित्र ओळखा. हा प्राणी कोठे राहतो आणि याची पाठ कशी असते?", ans:"हे कासव आहे. ते तलावात राहते आणि त्याची पाठ कठीण असते."},
+    {svg:"tree", q:"वाघ आल्यावर माकड कोठे जाऊन लपले?", ans:"माकड झाडावर जाऊन लपले."}
+  ],
+  m2:[
+    ["मैत्री कोणाकोणाची होती?","कासव आणि माकड यांची मैत्री होती."],
+    ["माकड कोठे लपले?","माकड झाडावर लपले."],
+    ["या पाठात कोणकोणते प्राणी आहेत?","कासव, माकड आणि वाघ हे प्राणी आहेत."],
+    ["वाघ कशाला दोष देत निघून गेला?","वाघ आपल्या मूर्खपणाला दोष देत निघून गेला."]
+  ]
+},
+"10":{
+  sem:"s1", title:"त्याचे होईल कल्याण",
+  mcq:[
+    ["'संगे' म्हणजे काय?",["मन","सोबत","एकटा","नाही"],"B) सोबत"],
+    ["'कल्याण' म्हणजे काय?",["वाईट","चांगले","बोल","भांडण"],"B) चांगले"],
+    ["'चित्त' या शब्दाचा अर्थ काय?",["डोळा","राग","मन","संगे"],"C) मन"],
+    ["आपण कसे बोलू नये?",["चांगले","वारंवार","खोटे","शांत"],"C) खोटे"],
+    ["दिसेल ते ________ नये.",["मागावे","मागू","पाहिजे","पाहू"],"B) मागू"]
+  ],
+  fill:[
+    ["नमुन्याप्रमाणे शब्द पूर्ण करा (ट - र = टक्कर) : न ________ ल.","नक्कल"],
+    ["नमुन्याप्रमाणे शब्द पूर्ण करा : च ________ ल.","चप्पल"],
+    ["नमुन्याप्रमाणे शब्द पूर्ण करा : अ ________ ल.","अक्कल"],
+    ["नमुन्याप्रमाणे शब्द पूर्ण करा : ग ________ त.","गम्मत"],
+    ["नमुन्याप्रमाणे शब्द पूर्ण करा : छ ________ र.","छप्पर"]
+  ],
+  tf:[
+    ["चांगली की वाईट सवय लिहा : सर्वांच्या बरोबर भांडण करणे.","वाईट सवय."],
+    ["चांगली की वाईट सवय लिहा : पायात चप्पल घालून चालणे.","चांगली सवय."],
+    ["चांगली की वाईट सवय लिहा : नेहमी खरे बोलणे.","चांगली सवय."],
+    ["चांगली की वाईट सवय लिहा : खूप गोड खाणे.","वाईट सवय."],
+    ["चांगली की वाईट सवय लिहा : दिसेल ते न मागणे.","चांगली सवय."]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) वाईट  (2) खोटे","(1) चांगले  (2) खरे / सत्य"],
+    ["एका महान संताचे नाव लिहा.","संत तुकाराम (किंवा श्री बसवेश्वर / संत ज्ञानेश्वर)."],
+    ["जोडाक्षर असलेला एक शब्द लिहा.","चप्पल / टक्कर / गम्मत / अक्कल."],
+    ["समानार्थी शब्द लिहा : (1) चित्त  (2) संगे","(1) मन  (2) सोबत"],
+    ["चूक की बरोबर ते लिहा : अनवाणी पायाने चालू नये.","बरोबर."]
+  ],
+  pic:[
+    {svg:"brush", q:"आपण फार गोड खाऊ नये असे का सांगितले आहे?", ans:"फार गोड खाल्ल्याने दात किडतात आणि आरोग्य बिघडते."},
+    {svg:"stone", q:"पायात चप्पल न घालता (अनवाणी) का चालू नये?", ans:"अनवाणी चालल्याने पायात काटे किंवा दगड टोचून जखम होऊ शकते."}
+  ],
+  m2:[
+    ["फार काय खाऊ नये?","फार गोड खाऊ नये."],
+    ["अनवाणी काय करू नये?","अनवाणी चालू नये."],
+    ["कोणासंगे काय करू नये?","कोणासंगे भांडू नये."],
+    ["कोणाला काय देऊ नये?","कोणालाही शिवी देऊ नये."]
+  ]
+},
+"11":{
+  sem:"s2", title:"जिद्द",
+  mcq:[
+    ["जागतिक अपंग दिन केव्हा साजरा करतात?",["15 ऑगस्ट","3 डिसेंबर","2 ऑक्टोबर","14 नोव्हेंबर"],"B) 3 डिसेंबर"],
+    ["शाळेच्या पटांगणावर काय घातला होता?",["मंडप","बाजार","सभा","तंबू"],"A) मंडप"],
+    ["रमेश काय पाहून थक्क झाला?",["कुबड्याच्या शर्यती","तीन चाकी सायकल शर्यत","तोंडात ब्रश धरून चित्र काढणे","क्रिकेट पाहताना"],"C) तोंडात ब्रश धरून चित्र काढणे"],
+    ["पायाने अधू असलेल्या मुलांनी कोणत्या शर्यतीत भाग घेतला?",["कबड्डी","फुटबॉल","तीन चाकी सायकल","व्हॉलीबॉल"],"C) तीन चाकी सायकल"],
+    ["'बालदिन' कोणत्या तारखेला असतो?",["3 डिसेंबर","15 ऑगस्ट","2 ऑक्टोबर","14 नोव्हेंबर"],"D) 14 नोव्हेंबर"]
+  ],
+  fill:[
+    ["अपंग दिन ________ रोजी साजरा करतात.","3 डिसेंबर"],
+    ["स्वातंत्र्य दिन ________ रोजी असतो.","15 ऑगस्ट"],
+    ["गांधी जयंती ________ रोजी असते.","2 ऑक्टोबर"],
+    ["बालदिन ________ रोजी असतो.","14 नोव्हेंबर"],
+    ["मनात ________ असल्यास कठीण कामही साध्य होते.","जिद्द"]
+  ],
+  tf:[
+    ["जोडी जुळवा : (1) दिन  (2) हात","(1) दिवस  (2) कर"],
+    ["जोडी जुळवा : (1) अंध  (2) पताका","(1) आंधळा  (2) फरफऱ्या"],
+    ["चूक की बरोबर ते लिहा : रमेश बाबांसोबत सामने पाहायला गेला होता.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : हात नसलेली मुले तोंडात ब्रश धरून चित्रे काढत होती.","बरोबर."],
+    ["जोडी जुळवा : (1) अपंग  (2) पंगू","(1) शरीराने अधू  (2) पांगळा"]
+  ],
+  gram:[
+    ["वचन बदला (कुबडी – कुबड्या) : (1) पाटी  (2) वाटी","(1) पाट्या  (2) वाट्या"],
+    ["वचन बदला : (1) गोटी  (2) लाठी","(1) गोट्या  (2) लाठ्या"],
+    ["वचन बदला : (1) चिमणी  (2) टोपी","(1) चिमण्या  (2) टोप्या"],
+    ["वचन बदला : (1) गाडी  (2) बाहुली","(1) गाड्या  (2) बाहुल्या"],
+    ["समानार्थी शब्द लिहा : (1) दिन  (2) हात","(1) दिवस  (2) कर"]
+  ],
+  pic:[
+    {svg:"cycle", q:"पायाने अधू असलेली मुले कोणत्या सायकलच्या शर्यतीत भाग घेतात?", ans:"तीन चाकी सायकलच्या शर्यतीत भाग घेतात."},
+    {svg:"flag", q:"शाळेच्या पटांगणावर स्पर्धेची तयारी कशी केली होती?", ans:"मोठा मंडप घालून व रंगीबेरंगी पताका लावून तयारी केली होती."}
+  ],
+  m2:[
+    ["अपंग दिन केव्हा साजरा करतात?","3 डिसेंबर रोजी अपंग दिन साजरा करतात."],
+    ["रमेश आपल्या बाबांसोबत कोठे गेला होता?","सामने पाहायला शाळेच्या पटांगणावर गेला होता."],
+    ["स्पर्धेत हात नसलेली मुले कशाने चित्रे काढत होती?","तोंडाने (तोंडात ब्रश धरून) चित्रे काढत होती."],
+    ["रमेशचे बाबा रमेशला काय म्हणाले?","मनात जिद्द असल्यास कठीण कामही साध्य होते, असे बाबा म्हणाले."]
+  ]
+},
+"12":{
+  sem:"s2", title:"कोकणचा राजा",
+  mcq:[
+    ["फुलांचा राजा कोण आहे?",["गुलाब","मोगरा","कमळ","झेंडू"],"A) गुलाब"],
+    ["फळांचा राजा कोण आहे?",["केळी","आंबा","पेरू","फणस"],"B) आंबा"],
+    ["प्राण्यांचा राजा कोण आहे?",["वाघ","हत्ती","सिंह","हरीण"],"C) सिंह"],
+    ["पक्ष्यांचा राजा कोण आहे?",["कावळा","पोपट","मोर","चिमणी"],"C) मोर"],
+    ["पायात पैंजण कोणी घातले आहेत?",["आंबा","मोर","कृष्ण","कोकिळा"],"C) कृष्ण"]
+  ],
+  fill:[
+    ["कोकणचा राजा ________ हा आहे.","आंबा"],
+    ["आभाळाचा रंग ________ आहे.","निळा"],
+    ["आंब्याच्या पानात ________ लपून बसते.","कोकिळा"],
+    ["मोर ________ नाचतो.","थुईथुई"],
+    ["कृष्ण ________ खेळ खेळत आहे.","टिपऱ्यांचा"]
+  ],
+  tf:[
+    ["जोडी जुळवा : (1) कोकणचा राजा  (2) राष्ट्रीय पक्षी","(1) झिम्मा खेळतो / आंबा  (2) मोर"],
+    ["जोडी जुळवा : (1) निळे  (2) बाळराजा","(1) आभाळ  (2) कृष्ण"],
+    ["जोडी जुळवा : (1) आंबा  (2) आंब्याच्या","(1) रस  (2) वनी"],
+    ["चूक की बरोबर ते लिहा : कोकणचा राजा आंबा आहे.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : उंच स्वराने कोकिळा बोलत आहे.","बरोबर."]
+  ],
+  gram:[
+    ["लयबद्ध शब्द लिहा : (1) गळतो  (2) फेकतो","(1) खेळतो  (2) नाचतो"],
+    ["लयबद्ध शब्द लिहा : सकाळी – ________","ओळी"],
+    ["'राजा' या शब्दाचे विरुद्धलिंगी रूप लिहा.","राणी."],
+    ["पायात घालायचे एक दागिने कोणते?","पैंजण."],
+    ["आपला राष्ट्रीय पक्षी कोणता?","मोर."]
+  ],
+  pic:[
+    {svg:"mango", q:"चित्र ओळखा. या फळाला कोकणचा काय म्हणतात?", ans:"हा आंबा आहे. आंब्याला 'कोकणचा राजा' म्हणतात."},
+    {svg:"bird", q:"आंब्याच्या पानात लपून गोड आवाजात कोण गाते?", ans:"कोकिळा गाते."}
+  ],
+  m2:[
+    ["कोकणचा राजा कोण आहे?","कोकणचा राजा आंबा आहे."],
+    ["कोकणचा राजा काय खेळत आहे?","कोकणचा राजा झिम्मा खेळत आहे."],
+    ["या कवितेत मोराला काय म्हटले आहे?","पक्ष्यांचा राजा म्हटले आहे."],
+    ["आंब्याच्या पानात कोण लपून बसते?","आंब्याच्या पानात कोकिळा लपून बसते."]
+  ]
+},
+"13":{
+  sem:"s2", title:"परोपकारी गरुड",
+  mcq:[
+    ["गरुडाचा स्वभाव कसा होता?",["स्वार्थी","परोपकारी","आळशी","रागीट"],"B) परोपकारी"],
+    ["आपण कोणाला मदत करावी?",["गरजूंना","स्वतःला","कोणालाही नाही","शत्रूला"],"A) गरजूंना"],
+    ["पूर्वीच्या काळी लोक प्रवास कसा करत होते?",["बसने","रेल्वेने","पायी","विमानाने"],"C) पायी"],
+    ["गरुड कोठे अडकला होता?",["घरट्यात","झुडपात","झाडावर","पाण्यात"],"B) झुडपात"],
+    ["कोणत्या पक्ष्याचा करुण स्वर ऐकू येत होता?",["चिमणी","कावळा","गरुड","पोपट"],"C) गरुड"]
+  ],
+  fill:[
+    ["दुसऱ्यांना मदत करणे म्हणजे ________ होय.","परोपकार"],
+    ["गरुडाने ________ चे प्राण वाचविले.","प्रवाशा"],
+    ["गरुडाने ________ ला पायात पकडले.","सापा"],
+    ["भला मोठा साप घराच्या ________ वरून आला.","कौलारू"],
+    ["प्रवाशाने ________ चे आभार मानले.","गरुडा"]
+  ],
+  tf:[
+    ["चूक की बरोबर ते लिहा : गरुड हा प्राणी आहे.","चूक (गरुड हा पक्षी आहे)."],
+    ["चूक की बरोबर ते लिहा : गरुडाने सापाला पायात पकडले.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : प्रवाशाने सापाचे आभार मानले.","चूक (गरुडाचे आभार मानले)."],
+    ["चूक की बरोबर ते लिहा : परोपकार म्हणजे दुसऱ्यांना मदत करणे.","बरोबर."],
+    ["जोडी जुळवा : (1) उंच उडणारा पक्षी  (2) सरपटणारा प्राणी","(1) गरुड  (2) साप"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) चांगले  (2) जवळ","(1) वाईट  (2) दूर"],
+    ["विरुद्धार्थी शब्द लिहा : (1) मोठा  (2) सुख","(1) लहान  (2) दुःख"],
+    ["नमुन्याप्रमाणे गटाचे नाव लिहा : गाय, बैल, घोडा, शेळी – ________","पाळीव प्राणी"],
+    ["नमुन्याप्रमाणे गटाचे नाव लिहा : संत्री, चिकू, आंबा, डाळिंब – ________","फळे"],
+    ["शब्दात लपलेले दोन शब्द लिहा : 'बालपण'","बाल, पण, बाण, लप (कोणतेही दोन)."]
+  ],
+  pic:[
+    {svg:"bird", q:"चित्र पाहून सांगा : झुडपात अडकलेल्या कोणत्या पक्ष्याला प्रवाशाने सोडवले?", ans:"गरुड पक्ष्याला प्रवाशाने सोडवले."},
+    {svg:"bird", q:"तुला माहीत असणाऱ्या कोणत्याही दोन पक्ष्यांची नावे लिहा.", ans:"गरुड, चिमणी, कावळा, पोपट (कोणतेही दोन)."}
+  ],
+  m2:[
+    ["गरुडाचे आभार कोणी मानले?","प्रवाशाने गरुडाचे आभार मानले."],
+    ["गरुडाने कोणाचे प्राण वाचविले?","गरुडाने प्रवाशाचे प्राण वाचविले."],
+    ["दोन सरपटणाऱ्या प्राण्यांची नावे लिहा.","साप, पाल (किंवा मगर, कासव)."],
+    ["या पाठातून आपल्याला कोणती शिकवण मिळते?","संकटात सापडलेल्या गरजूंना नेहमी मदत करावी व परोपकारी बनावे."]
+  ]
+},
+"14":{
+  sem:"s2", title:"गाडी आली गाडी आली (कविता)",
+  mcq:[
+    ["संत्री कोठून आणली?",["बेळगावी","हुबळी","चिकोडी","कुर्ग"],"D) कुर्ग"],
+    ["अथणीहून कोणते फळ आणले?",["आंबा","चिकू","पेरू","द्राक्षे"],"D) द्राक्षे"],
+    ["केळीची गाडी कोणत्या गावाहून आली?",["अथणी","रायबाग","बेळगाव","निपाणी"],"B) रायबाग"],
+    ["नारळ कोठून आणले?",["कारवार","कुर्ग","कोल्हापूर","संकेश्वर"],"A) कारवार"],
+    ["बेळगावचा प्रसिद्ध खाद्यपदार्थ कोणता?",["बासुंदी","पेढे","कुंदा","चिवडा"],"C) कुंदा"]
+  ],
+  fill:[
+    ["गाडी आली गाडी आली ________ पळा रे.","चला"],
+    ["बेळगावहून ________ आणला.","कुंदा"],
+    ["अथणीहून ________ आणली.","द्राक्षे"],
+    ["रायबागहून ________ आणली.","केळी"],
+    ["गाडी थांबली ________ मारा रे.","धक्का"]
+  ],
+  tf:[
+    ["जोडी जुळवा : (1) गाडी  (2) चालक","(1) वाहन  (2) गाडी चालवणारा"],
+    ["जोडी जुळवा : (1) स्थानक  (2) प्रवासी","(1) गाडी थांबण्याचे ठिकाण  (2) प्रवास करणारी व्यक्ती"],
+    ["गटात न बसणारा शब्द ओळखा : कोबी, भेंडी, चिमणी, वांगी.","चिमणी"],
+    ["गटात न बसणारा शब्द ओळखा : केळी, संत्री, आंबा, बस.","बस"],
+    ["गटात न बसणारा शब्द ओळखा : गुलाब, कमळ, कावळा, चाफा.","कावळा"]
+  ],
+  gram:[
+    ["'न' अक्षरापासून सुरू होणारे दोन शब्द लिहा.","नळ, नयन (किंवा नारळ, नदी)."],
+    ["'क' अक्षरापासून सुरू होणारे दोन शब्द लिहा.","कमळ, करवत (किंवा कपाट, केळी)."],
+    ["'म' अक्षरापासून सुरू होणारे दोन शब्द लिहा.","मन, मका (किंवा मांजर, मोर)."],
+    ["गटात न बसणारा शब्द ओळखा : बस, जीप, ट्रक, मिरची.","मिरची"],
+    ["गटात न बसणारा शब्द ओळखा : हिरवा, निळा, लाल, मुंगी.","मुंगी"]
+  ],
+  pic:[
+    {svg:"train", q:"चित्र ओळखा. ही गाडी कसा आवाज करत आली?", ans:"ही आगगाडी आहे. ती 'झुक झुक झुक' करत आली."},
+    {svg:"tree", q:"नारळाच्या झाडापासून बनणारी कोणतीही एक वस्तू लिहा.", ans:"झाडू (किंवा चटई, दोरी)."}
+  ],
+  m2:[
+    ["गाडी आल्यावर काय करायला सांगितले आहे?","गाडी आल्यावर पळायला सांगितले आहे."],
+    ["गाडी थांबल्यावर काय करायचे आहे?","गाडी थांबल्यावर धक्का मारायला सांगितले आहे."],
+    ["कारवारहून व कुर्गहून काय आणले?","कारवारहून नारळ आणि कुर्गहून संत्री आणली."],
+    ["खोबरे घालून आई कोणते दोन पदार्थ करते?","खोबऱ्याची वडी, करंजी, मोदक, चटणी (कोणतेही दोन)."]
+  ]
+},
+"15":{
+  sem:"s2", title:"गोड सारंगी",
+  mcq:[
+    ["सारंगीचा आवाज कसा होता?",["कर्कश","गोड","मोठा","लहान"],"B) गोड"],
+    ["सारंगी हे एक ________ आहे.",["वाद्य","खेळणे","भांडे","फळ"],"A) वाद्य"],
+    ["सारंगीचा आवाज कोणाला गोड वाटत नव्हता?",["भोलाला","गावकऱ्यांना","मुलांना","सर्वांना"],"A) भोलाला"],
+    ["सारंगी कोणी चाटली?",["वादकाने","भोलाने","गावकऱ्यांनी","कोणी नाही"],"B) भोलाने"],
+    ["सारंगी वादकाला काय आवडते?",["खेळणे","झोपणे","सारंगीवादन","बोलणे"],"C) सारंगीवादन"]
+  ],
+  fill:[
+    ["रात्री देवळाच्या ________ बसून त्याने सारंगी वाजवली.","पायरीवर"],
+    ["भोलाने ________ सारंगी चाटली.","जिभेने"],
+    ["गावकरी ________ आवाज ऐकून खुश झाले.","सारंगीचा"],
+    ["भोलाने रागाने ________ झुडपात टाकली.","सारंगी"],
+    ["भोलाला सारंगी ________ लागली नाही.","गोड"]
+  ],
+  tf:[
+    ["चूक की बरोबर ते लिहा : भोलाने सारंगी चाटून बघितली.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : सारंगीचा आवाज गोड होता.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : भोलाला सारंगी गोड लागली.","चूक."],
+    ["चूक की बरोबर ते लिहा : भोलाने सारंगी नदीत टाकली.","चूक (झुडपात टाकली)."],
+    ["जोडी जुळवा : (1) सारंगी  (2) सुमधुर","(1) एक वाद्य  (2) अतिशय गोड"]
+  ],
+  gram:[
+    ["नमुन्याप्रमाणे लिहा (घर – घरोघरी) : (1) गाव  (2) दार","(1) गावोगावी  (2) दारोदारी"],
+    ["नमुन्याप्रमाणे लिहा (घर – घरोघरी) : (1) देश  (2) क्षण","(1) देशोदेशी  (2) क्षणोक्षणी"],
+    ["नमुन्याप्रमाणे लिहा (घर – घरोघरी) : (1) गल्ली  (2) पान","(1) गल्लोगल्ली  (2) पानोपानी"],
+    ["'भोला' ऐवजी 'माधुरी' घालून वाक्य लिहा : भोला शांत होता.","माधुरी शांत होती."],
+    ["'भोला' ऐवजी 'माधुरी' घालून वाक्य लिहा : भोला तिथून निघून गेला.","माधुरी तिथून निघून गेली."]
+  ],
+  pic:[
+    {svg:"drum", q:"चित्रातील वाद्य ओळखा : (ढोलकी / टाळ / बासरी)", ans:"ढोलकी."},
+    {svg:"drum", q:"तुला माहीत असणाऱ्या कोणत्याही दोन वाद्यांची नावे लिहा.", ans:"सारंगी, तबला, ढोलकी, बासरी, टाळ (कोणतीही दोन)."}
+  ],
+  m2:[
+    ["गावात कोण आला होता?","गावात सारंगीवादक आला होता."],
+    ["भोला कोणाजवळ जाऊन बसला?","भोला सारंगीवादकाजवळ जाऊन बसला."],
+    ["सारंगी झुडपात कोणी टाकली?","भोलाने सारंगी झुडपात टाकली."],
+    ["भोला मूर्ख होता की हुशार?","भोला मूर्ख होता."]
+  ]
+},
+"16":{
+  sem:"s2", title:"चला चला रे (कविता)",
+  mcq:[
+    ["'चला चला रे' या कवितेचे कवी कोण?",["श्री गोविंद केळकर","कुसुमाग्रज","बालकवी","श्याम कुरळे"],"A) श्री गोविंद केळकर"],
+    ["पतंगासाठी लागणारा खास दोरा कोणता?",["रील","सुतळी","मांजा","रस्सी"],"C) मांजा"],
+    ["पतंगाला वरती कोण नेतो?",["ऊन","वारा","पाऊस","ढग"],"B) वारा"],
+    ["मुले पतंगाचा खेळ कोठे खेळत आहेत?",["नदीकाठी","घरावर","शेतात","शाळेत"],"A) नदीकाठी"],
+    ["मुले कशासाठी चालली आहेत?",["खेळण्यास","अभ्यास करण्यास","झोपण्यास","जेवण्यास"],"A) खेळण्यास"]
+  ],
+  fill:[
+    ["चला चला रे ________. (खेळूया / रडूया)","खेळूया"],
+    ["हसू खेळू ________ राहू. (सुखात / दुःखात)","सुखात"],
+    ["गिरकी घेऊ ________. (घरघर / गरगर)","गरगर"],
+    ["आज ________ दिवस सुखाचा. (सुट्टीचा / शाळेचा)","सुट्टीचा"],
+    ["आपण सगळे ________ होऊ. (वेगवेगळे / एकच)","एकच"]
+  ],
+  tf:[
+    ["लयबद्ध शब्द जोडा : (1) खेळूया  (2) होऊ","(1) नाचूया  (2) राहू"],
+    ["लयबद्ध शब्द जोडा : (1) सुंदर  (2) गाणी","(1) वरवर  (2) पाणी"],
+    ["समानार्थी शब्द लिहा : (1) वारा  (2) ढग","(1) वायू  (2) मेघ"],
+    ["समानार्थी शब्द लिहा : (1) मित्र  (2) छान","(1) दोस्त  (2) सुंदर"],
+    ["चूक की बरोबर ते लिहा : सुट्टीच्या दिवशी अभ्यासाचा गोंधळ नसतो.","बरोबर."]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) सुख  (2) हसणे","(1) दुःख  (2) रडणे"],
+    ["विरुद्धार्थी शब्द लिहा : (1) वर  (2) जाणे","(1) खाली  (2) येणे"],
+    ["नमुन्याप्रमाणे 'या' जोडून लिहा (खेळ – खेळूया) : (1) पळ  (2) नाच","(1) पळूया  (2) नाचूया"],
+    ["नमुन्याप्रमाणे 'या' जोडून लिहा : (1) जेव  (2) हस","(1) जेवूया  (2) हसूया"],
+    ["समानार्थी शब्द लिहा : (1) बॉल  (2) गोंधळ","(1) चेंडू  (2) गडबड"]
+  ],
+  pic:[
+    {svg:"kite", q:"चित्र ओळखा. याला उंच आकाशात कोण नेतो?", ans:"हा पतंग आहे. पतंगाला वारा उंच आकाशात नेतो."},
+    {svg:"kite", q:"पतंग उडवण्यासाठी कोणता खास दोरा वापरतात?", ans:"मांजा वापरतात."}
+  ],
+  m2:[
+    ["मुले कशासाठी चालली आहेत?","मुले खेळण्यासाठी चालली आहेत."],
+    ["कोणता दिवस मुलांना सुखाचा वाटतो?","सुट्टीचा दिवस मुलांना सुखाचा वाटतो."],
+    ["आठवड्यातील कोणत्या दिवशी मुलांना सुट्टी असते?","रविवारी मुलांना सुट्टी असते."],
+    ["पतंगांना कोठे जाऊ द्यायचे आहे?","पतंगांना उंच आकाशात जाऊ द्यायचे आहे."]
+  ]
+},
+"17":{
+  sem:"s2", title:"निरोगी शरीर",
+  mcq:[
+    ["विनायकचा कोणत्या स्पर्धेत पहिला नंबर आला?",["कबड्डी","खो-खो","कॅरम","कुस्ती"],"D) कुस्ती"],
+    ["खालीलपैकी पालेभाजी कोणती आहे?",["आंबा","बटाटा","केळी","अंबाडा"],"D) अंबाडा"],
+    ["'विश्रांती घेणे' म्हणजे काय?",["आराम घेणे","काम करणे","अभ्यास करणे","खेळणे"],"A) आराम घेणे"],
+    ["खालीलपैकी कोणती भाजी शिजवून खातात?",["गाजर","टोमॅटो","बीट","दोडका"],"D) दोडका"],
+    ["विनायकला बक्षीस काय मिळाले?",["मोठी पेन","पुस्तक","मोठी ढाल","पेटी"],"C) मोठी ढाल"]
+  ],
+  fill:[
+    ["विश्रांती घेतल्यामुळे ________ येत नाही.","थकवा"],
+    ["शरीराची ________ ठेवली पाहिजे.","स्वच्छता"],
+    ["रस्त्यावरचे उघडे ________ खाऊ नये.","पदार्थ"],
+    ["व्यायाम केल्यामुळे अन्न ________ होते.","पचन"],
+    ["जेवणाआधी ________ धुवावेत.","हात"]
+  ],
+  tf:[
+    ["चूक की बरोबर ते लिहा : दररोज लवकर उठले पाहिजे.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : आपण गोळ्या, चॉकलेट जास्त खाऊ नये.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : शरीराला विश्रांतीची गरज नसते.","चूक."],
+    ["चूक की बरोबर ते लिहा : उघड्यावरचे अन्न खावे.","चूक."],
+    ["चूक की बरोबर ते लिहा : डोळ्यांसाठी मोबाईलचा अतिवापर हानिकारक आहे.","बरोबर."]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) जास्त  (2) श्रीमंत","(1) कमी  (2) गरीब"],
+    ["विरुद्धार्थी शब्द लिहा : (1) स्वच्छ  (2) झोपणे","(1) अस्वच्छ  (2) उठणे"],
+    ["जोडी जुळवा : (1) दात  (2) केस","(1) घासावे  (2) विंचरावे"],
+    ["जोडी जुळवा : (1) पाणी  (2) भाज्या","(1) भरपूर प्यावे  (2) खाव्यात"],
+    ["दुधापासून बनणारे दोन पदार्थ लिहा.","दही, तूप, लोणी, पेढे, खीर (कोणतेही दोन)."]
+  ],
+  pic:[
+    {svg:"brush", q:"चित्र ओळखा. दिवसातून किती वेळा दात घासावेत?", ans:"हा दात घासण्याचा ब्रश आहे. दिवसातून दोन वेळा दात घासावेत."},
+    {svg:"brush", q:"नखे चावणे ही सवय चांगली आहे की वाईट?", ans:"वाईट सवय आहे."}
+  ],
+  m2:[
+    ["आपण दररोज केव्हा उठावे असे आई सांगते?","आपण दररोज लवकर उठावे असे आई सांगते."],
+    ["मुलांनी दररोज काय करण्याचा निश्चय केला?","मुलांनी दररोज व्यायाम करण्याचा निश्चय केला."],
+    ["कच्च्या खायच्या कोणत्याही दोन भाज्या लिहा.","गाजर, काकडी, टोमॅटो, मुळा (कोणत्याही दोन)."],
+    ["शरीराला विश्रांती कशासाठी हवी?","थकवा दूर होण्यासाठी शरीराला विश्रांती हवी."]
+  ]
+},
+"18":{
+  sem:"s2", title:"आणखी कोण? (कविता)",
+  mcq:[
+    ["जमिनीवर चालणारे वाहन कोणते?",["बस","जहाज","विमान","होडी"],"A) बस"],
+    ["आकाशातून उडणारे वाहन कोणते?",["विमान","रिक्षा","कार","बैलगाडी"],"A) विमान"],
+    ["पाण्यावर तरंगणारे वाहन कोणते?",["घोडागाडी","जीप","बस","जहाज"],"D) जहाज"],
+    ["जास्त प्रवासी घेऊन जाणारे वाहन कोणते?",["कार","रिक्षा","स्कूटर","आगगाडी"],"D) आगगाडी"],
+    ["खालीलपैकी पेट्रोलवर कोणते वाहन पळते?",["स्कूटर","बैलगाडी","घोडागाडी","सायकल"],"A) स्कूटर"]
+  ],
+  fill:[
+    ["सौरशक्ती ________ पासून मिळते.","सूर्या"],
+    ["मनुष्य ________ खाऊन जगतो.","धान्य (अन्न)"],
+    ["पंखा ________ वर चालतो.","विजे"],
+    ["कॉम्प्युटरला मराठीत ________ म्हणतात.","संगणक"],
+    ["कार व रिक्षा ________ वर चालतात.","पेट्रोल"]
+  ],
+  tf:[
+    ["गटात न बसणारा शब्द लिहा : आंबा, पेरू, गुलाब, केळी.","गुलाब (फूल आहे; बाकी फळे आहेत)."],
+    ["गटात न बसणारा शब्द लिहा : टी.व्ही., कॉम्प्युटर, पंखा, रिक्षा.","रिक्षा"],
+    ["गटात न बसणारा शब्द लिहा : जहाज, बस, रिक्षा, कार.","जहाज (पाण्यातील वाहन)."],
+    ["गटात न बसणारा शब्द लिहा : मुंगी, माशी, डास, हरीण.","हरीण"],
+    ["गटात न बसणारा शब्द लिहा : कावळा, मनुष्य, चिमणी, पोपट.","मनुष्य"]
+  ],
+  gram:[
+    ["जोडी जुळवा : (1) सौरशक्ती  (2) पंखा","(1) सूर्यापासून  (2) वीज"],
+    ["जोडी जुळवा : (1) मनुष्य  (2) कार","(1) धान्य  (2) पेट्रोल"],
+    ["आकाशात उडणारी दोन वाहने लिहा.","विमान, हेलिकॉप्टर, रॉकेट (कोणतीही दोन)."],
+    ["पाण्यात चालणारी दोन वाहने लिहा.","जहाज, बोट, पाणबुडी (कोणतीही दोन)."],
+    ["जमिनीवर चालणारी दोन वाहने लिहा.","बस, कार, रिक्षा, रेल्वे (कोणतीही दोन)."]
+  ],
+  pic:[
+    {svg:"bus", q:"चित्रातील वाहन कोठे चालते? (जमिनीवर / पाण्यात / आकाशात)", ans:"बस जमिनीवर (रस्त्यावर) चालते."},
+    {svg:"plane", q:"चित्रातील वाहन कोठे उडते? त्याचे नाव लिहा.", ans:"हे विमान आहे. विमान आकाशात उडते."}
+  ],
+  m2:[
+    ["डिझेलवर चालणारी दोन वाहने कोणती?","ट्रॅक्टर, मोटार (बस/ट्रक)."],
+    ["पेट्रोलवर चालणाऱ्या दोन वाहनांची नावे लिहा.","स्कूटर, रिक्षा, कार."],
+    ["चार चाके असणारी दोन वाहने कोणती?","कार आणि जीप."],
+    ["विजेवर चालणाऱ्या दोन वस्तूंची नावे लिहा.","पंखा, टी.व्ही., संगणक (कोणत्याही दोन)."]
+  ]
+},
+"19":{
+  sem:"s2", title:"खेळ खेळूया लंगडीचा",
+  mcq:[
+    ["लताने मैदान कशाने आखले?",["छोट्या काठीने","खडूने","दोरीने","पेनने"],"A) छोट्या काठीने"],
+    ["सुरेख लंगडी कोण घालत होता?",["रवी","लता","ताई","शाहिद"],"A) रवी"],
+    ["शाहिदने लताला कसे बाद केले?",["पटक्यात","झटक्यात","उशिरा","हळू"],"B) झटक्यात"],
+    ["मुले कोणत्या तासाला खेळत होती?",["गणिताच्या","खेळाच्या","विज्ञानाच्या","मराठीच्या"],"B) खेळाच्या"],
+    ["मुले शेवटी कोणता खेळ खेळली?",["लंगडी","पकडापकडी","चोर पोलीस","लपंडाव"],"A) लंगडी"]
+  ],
+  fill:[
+    ["पक्ष्यांचा ________. (थवा / बाग)","थवा"],
+    ["फुलांची ________. (बाग / रास)","बाग"],
+    ["द्राक्षांचा ________. (घोस / घड)","घोस"],
+    ["केळींचा ________. (घड / पोळे)","घड"],
+    ["खेळाडूंचा ________. (संघ / टोळी)","संघ"]
+  ],
+  tf:[
+    ["चूक की बरोबर ते लिहा : मुले घरात खेळत होती.","चूक (मैदानावर खेळत होती)."],
+    ["चूक की बरोबर ते लिहा : लंगडी खेळल्याने पाय मजबूत होतात.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : मुलांनी खो-खो हा खेळ खेळला.","चूक (लंगडी खेळली)."],
+    ["चूक की बरोबर ते लिहा : लंगडी खेळात उड्या मारत दुसऱ्यांना पकडतात.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : दररोज खेळावे.","बरोबर."]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) लहान  (2) आत","(1) मोठा  (2) बाहेर"],
+    ["विरुद्धार्थी शब्द लिहा : (1) शेवट  (2) हरणे","(1) सुरुवात  (2) जिंकणे"],
+    ["जोडी जुळवा : (1) कॅरम  (2) विटी","(1) सोंगट्या  (2) दांडू"],
+    ["जोडी जुळवा : (1) बॅट  (2) पकडा","(1) बॉल  (2) पकडी"],
+    ["नमुन्याप्रमाणे लिहा (मुलगा – मुले) : (1) घर  (2) पान","(1) घरे  (2) पाने"]
+  ],
+  pic:[
+    {svg:"cycle", q:"लंगडी खेळात किती पायावर उड्या मारत चालतात?", ans:"लंगडी खेळात एका पायावर उड्या मारत चालतात."},
+    {svg:"flag", q:"'नको! सर्व मिळून लंगडी खेळूया.' – हे वाक्य कोणी कोणास म्हटले?", ans:"अनुताईंनी मुलांना म्हटले."}
+  ],
+  m2:[
+    ["शिक्षिकेचे नाव काय होते?","शिक्षिकेचे नाव अनुताई होते."],
+    ["लताने मुला-मुलींचे किती गट केले?","लताने मुला-मुलींचे दोन गट केले."],
+    ["लंगडी घालण्यास कोणी सुरुवात केली?","लंगडी घालण्यास शाहिदने सुरुवात केली."],
+    ["रेश्माचे सर्वांनी कौतुक का केले?","रेश्मा शेवटपर्यंत आऊट झाली नाही म्हणून सर्वांनी तिचे कौतुक केले."]
+  ]
+}
+};
 
-        // Select Random Questions
-        // 2 MCQ, 2 Fill, 2 Solve, 1 Long
-        var mcqs = pickRandom(chapterData.mcq, 2);
-        var fills = pickRandom(chapterData.fill, 2);
-        var solves = pickRandom(chapterData.solve, 2);
-        var longs = pickRandom(chapterData.long, 1);
+var lessonWrap=root.querySelector("#sg2m26Lessons"),school=root.querySelector("#sg2m26School"),test=root.querySelector("#sg2m26Test"),timeEl=root.querySelector("#sg2m26Time"),statusEl=root.querySelector("#sg2m26Status"),previewArea=root.querySelector("#sg2m26PreviewArea"),paper=root.querySelector("#sg2m26Paper"),btnGen=root.querySelector("#sg2m26Generate"),btnKey=root.querySelector("#sg2m26Key"),btnPrev=root.querySelector("#sg2m26Preview"),btnPrint=root.querySelector("#sg2m26Print"),btnAll=root.querySelector("#sg2m26SelectAll");
+var current=null,paperMode="qcas",activeCat="all",selectedMarks=20;
 
-        var html = '<div class="sg5-watermark">SmartGuruji </div>';
-        
-        html += '<div class="sg5-paper-header">';
-        html += '<h1 class="sg5-school-title">' + school + '</h1>';
-        html += '<h2 class="sg5-exam-title">LBA आधारित सराव चाचणी</h2>';
-        html += '<div class="sg5-meta-row"><span>इयत्ता: 5 वी</span><span>विषय: गणित</span></div>';
-        html += '<div class="sg5-meta-row"><span>पाठ: ' + chapterData.title + '</span><span>गुण: 10</span></div>';
-        html += '</div>';
+Object.keys(DB).forEach(function(k){
+  var it=DB[k];
+  var lab=document.createElement("label");
+  lab.className="sg2m26-lesson";
+  lab.setAttribute("data-sem",it.sem);
+  var bdg=it.sem==="s1"?'<span class="sg2m26-badge sg2m26-bS1">सत्र 1</span>':'<span class="sg2m26-badge sg2m26-bS2">सत्र 2</span>';
+  lab.innerHTML='<input type="checkbox" class="sg2m26-chk" value="'+k+'"> <span>'+bdg+'पाठ '+k+'. '+it.title+'</span>';
+  lessonWrap.appendChild(lab);
+});
 
-        // Q1. MCQ (2 Marks)
-        html += '<div class="sg5-q-main">प्र.१. योग्य उत्तर निवडून लिहा. (२ गुण)</div>';
-        var keyHtml = '<div class="sg5-key-sheet"><div class="sg5-key-title">उत्तरतालिका (Answer Key)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.१. योग्य उत्तर:</div>';
-        
-        for(var i=0; i<mcqs.length; i++){
-            html += '<div class="sg5-q-sub">' + mcqs[i].q + '</div>';
-            html += '<div class="sg5-options">';
-            for(var j=0; j<mcqs[i].opts.length; j++){
-                html += '<span>' + String.fromCharCode(65+j) + ') ' + mcqs[i].opts[j] + '</span>';
-            }
-            html += '</div>';
-            keyHtml += '<div class="sg5-key-ans">' + mcqs[i].q.split(' ')[0] + ' उत्तर: ' + mcqs[i].ans + '</div>';
-        }
+var markBtns=root.querySelectorAll(".sg2m26-markBtn");
+for(var m=0;m<markBtns.length;m++){
+  markBtns[m].addEventListener("click",function(){
+    selectedMarks=parseInt(this.getAttribute("data-marks"),10)||20;
+    for(var j=0;j<markBtns.length;j++){markBtns[j].classList.remove("sg2m26-active");}
+    this.classList.add("sg2m26-active");
+    if(selectedMarks===15){timeEl.value="30";}
+    else if(selectedMarks===20){timeEl.value="45";}
+    else{timeEl.value="60";}
+  });
+}
 
-        // Q2. Fill in the blanks (2 Marks)
-        html += '<div class="sg5-q-main">प्र.२. रिकाम्या जागा भरा / एका वाक्यात उत्तरे लिहा. (२ गुण)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.२. अचूक उत्तरे:</div>';
-        for(var i=0; i<fills.length; i++){
-            html += '<div class="sg5-q-sub">' + fills[i].q + '</div><div class="sg5-ans-line"></div>';
-            keyHtml += '<div class="sg5-key-ans">' + fills[i].q.split(' ')[0] + ' उत्तर: ' + fills[i].ans + '</div>';
-        }
-
-        // Q3. Solve (4 Marks)
-        html += '<div class="sg5-q-main">प्र.३. खालील उदाहरणे सोडवा. (४ गुण)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.३. अचूक उत्तरे:</div>';
-        for(var i=0; i<solves.length; i++){
-            html += '<div class="sg5-q-sub">' + solves[i].q + '</div><div class="sg5-ans-box"></div>';
-            keyHtml += '<div class="sg5-key-ans">' + solves[i].q.split(' ')[0] + ' उत्तर: ' + solves[i].ans + '</div>';
-        }
-
-        // Q4. Long (2 Marks)
-        html += '<div class="sg5-q-main">प्र.४. खालील शाब्दिक उदाहरणे सोडवा / सविस्तर उत्तरे लिहा. (२ गुण)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.४. अचूक उत्तरे:</div>';
-        for(var i=0; i<longs.length; i++){
-            html += '<div class="sg5-q-sub">' + longs[i].q + '</div><div class="sg5-ans-box" style="height: 100px;"></div>';
-            keyHtml += '<div class="sg5-key-ans">' + longs[i].q.split(' ')[0] + ' उत्तर: ' + longs[i].ans + '</div>';
-        }
-
-        keyHtml += '</div>'; // End Key
-
-        document.getElementById("sg5PaperTarget").innerHTML = html + keyHtml;
-
-        // Enable buttons
-        document.getElementById("sg5BtnKey").disabled = false;
-        document.getElementById("sg5BtnPreview").disabled = false;
-        document.getElementById("sg5BtnPrint").disabled = false;
-        var previewArea = document.getElementById("sg5PreviewArea");
-        previewArea.style.display = "block";
-        previewArea.scrollIntoView({behavior: "smooth", block: "start"});
+var catBtns=root.querySelectorAll(".sg2m26-catBtn");
+for(var c=0;c<catBtns.length;c++){
+  catBtns[c].addEventListener("click",function(){
+    activeCat=this.getAttribute("data-cat");
+    for(var j=0;j<catBtns.length;j++){catBtns[j].classList.remove("sg2m26-catOn");}
+    this.classList.add("sg2m26-catOn");
+    var items=lessonWrap.querySelectorAll(".sg2m26-lesson");
+    for(var k=0;k<items.length;k++){
+      items[k].style.display=(activeCat==="all"||items[k].getAttribute("data-sem")===activeCat)?"flex":"none";
     }
+  });
+}
 
-    function escapeHtml(value) {
-        return String(value)
-            .replace(/&/g, "&amp;")
-            .replace(/</g, "&lt;")
-            .replace(/>/g, "&gt;")
-            .replace(/"/g, "&quot;")
-            .replace(/'/g, "&#39;");
-    }
+function syncModeTabs(mode){
+  paperMode=mode;
+  var btns=root.querySelectorAll(".sg2m26-tabBtn,.sg2m26-miniTab");
+  for(var i=0;i<btns.length;i++){
+    if(btns[i].getAttribute("data-mode")===mode){btns[i].classList.add("sg2m26-active");}
+    else{btns[i].classList.remove("sg2m26-active");}
+  }
+  if(current){render();}
+}
+var modeBtns=root.querySelectorAll(".sg2m26-tabBtn,.sg2m26-miniTab");
+for(var mb=0;mb<modeBtns.length;mb++){
+  modeBtns[mb].addEventListener("click",function(){syncModeTabs(this.getAttribute("data-mode"));});
+}
 
-    function pickRandom(arr, count) {
-        var copy = arr.slice();
-        var result = [];
-        for(var i=0; i<count; i++) {
-            if(copy.length === 0) break;
-            var idx = Math.floor(Math.random() * copy.length);
-            result.push(copy[idx]);
-            copy.splice(idx, 1);
-        }
-        return result;
-    }
+function esc(v){var d=document.createElement("div");d.textContent=v==null?"":String(v);return d.innerHTML;}
+function shuf(a){var x=a.slice(),i,j,t;for(i=x.length-1;i>0;i--){j=Math.floor(Math.random()*(i+1));t=x[i];x[i]=x[j];x[j]=t;}return x;}
+function checked(){return Array.prototype.slice.call(root.querySelectorAll(".sg2m26-chk:checked")).map(function(x){return x.value;});}
+function msg(t,good){statusEl.className="sg2m26-status "+(good?"sg2m26-ok":"sg2m26-warn");statusEl.textContent=t;}
+function pool(ids,type){var a=[];ids.forEach(function(id){a=a.concat(DB[id][type]||[]);});return shuf(a);}
 
-    function toggleKey() {
-        var keySheet = document.querySelector('.sg5-key-sheet');
-        if(keySheet) {
-            if(keySheet.style.display === 'block') {
-                keySheet.style.display = 'none';
-            } else {
-                keySheet.style.display = 'block';
-            }
-        }
-    }
+function generate(){
+  var ids=checked();
+  if(!ids.length){msg("कृपया किमान एक पाठ किंवा कविता निवडा.",false);alert("कृपया किमान एक पाठ किंवा कविता निवडा.");return;}
+  var targetMarks=selectedMarks;
+  var p={
+    mcq:pool(ids,"mcq"),
+    fill:pool(ids,"fill"),
+    tf:pool(ids,"tf"),
+    gram:pool(ids,"gram"),
+    pic:pool(ids,"pic"),
+    m2:pool(ids,"m2")
+  };
 
-    function togglePreview() {
-        var preview = document.getElementById("sg5PreviewArea");
-        if(preview.style.display === 'block') {
-            preview.style.display = 'none';
-        } else {
-            preview.style.display = 'block';
-            preview.scrollIntoView({behavior: "smooth"});
-        }
-    }
+  /* Class 2 Easy & Child-Friendly Blueprint (Max 2 marks per question, NO long/hard essays) */
+  var blueprint={
+    15:{mcq:3,fill:3,tf:2,gram:2,pic:1,m2:2},
+    20:{mcq:4,fill:3,tf:3,gram:3,pic:1,m2:3},
+    30:{mcq:5,fill:5,tf:5,gram:5,pic:2,m2:4}
+  };
+  var bp=blueprint[targetMarks]||blueprint[20];
 
-    // Bind Events
-    document.getElementById("sg5BtnGenerate").addEventListener("click", generatePaper);
-    document.getElementById("sg5BtnKey").addEventListener("click", toggleKey);
-    document.getElementById("sg5BtnPreview").addEventListener("click", togglePreview);
-    document.getElementById("sg5BtnPrint").addEventListener("click", printPaper);
+  var wMcq=Math.min(bp.mcq,p.mcq.length);
+  var wFill=Math.min(bp.fill,p.fill.length);
+  var wTf=Math.min(bp.tf,p.tf.length);
+  var wGram=Math.min(bp.gram,p.gram.length);
+  var wPic=Math.min(bp.pic,p.pic.length);
+  var wM2=Math.min(bp.m2,p.m2.length);
 
-    function printPaper() {
-        var paper = document.getElementById("sg5PaperTarget");
-        if (!paper || !paper.innerHTML.trim()) return;
+  var used=wMcq+wFill+wTf+wGram+wPic+(wM2*2);
+  var rem=targetMarks-used;
 
-        var printWindow = window.open("", "_blank", "width=900,height=700");
-        if (!printWindow) {
-            alert("Print window उघडता आले नाही. कृपया Pop-up परवानगी द्या.");
-            return;
-        }
+  while(rem>=2 && p.m2.length>wM2){wM2++;rem-=2;}
+  while(rem>=1 && p.mcq.length>wMcq){wMcq++;rem-=1;}
+  while(rem>=1 && p.fill.length>wFill){wFill++;rem-=1;}
+  while(rem>=1 && p.tf.length>wTf){wTf++;rem-=1;}
+  while(rem>=1 && p.gram.length>wGram){wGram++;rem-=1;}
+  while(rem>=1 && p.pic.length>wPic){wPic++;rem-=1;}
 
-        var printDoc = printWindow.document;
-        printDoc.open();
-        printDoc.write("<!DOCTYPE html><html lang='mr'><head><meta charset='UTF-8'>");
-        printDoc.write("<meta name='viewport' content='width=device-width, initial-scale=1'>");
-        printDoc.write("<title>इयत्ता 5 वी गणित - LBA प्रश्नपत्रिका</title>");
-        printDoc.write("<link href='https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap' rel='stylesheet'>");
-        printDoc.write("<style>");
-        printDoc.write("@page{size:A4 portrait;margin:15mm}*{box-sizing:border-box}body{margin:0;color:#000;font-family:'Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:12pt;line-height:1.5}");
-        printDoc.write(".sg5-a4-sheet{width:100%;min-height:0;margin:0;padding:0 0 18mm;position:relative;box-shadow:none}");
-        printDoc.write(".sg5-paper-header{text-align:center;border-bottom:2px solid #000;padding-bottom:10px;margin-bottom:15px}");
-        printDoc.write(".sg5-school-title{font-size:20pt;font-weight:900;margin:0}.sg5-exam-title{font-size:15pt;font-weight:800;margin:5px 0}");
-        printDoc.write(".sg5-meta-row{display:flex;justify-content:space-between;gap:12px;font-weight:700;margin-top:8px;font-size:11pt}");
-        printDoc.write(".sg5-q-main{font-weight:900;font-size:12pt;margin:14px 0 5px;break-after:avoid}");
-        printDoc.write(".sg5-q-sub{font-weight:600;margin:8px 0 4px 12px;break-inside:avoid}");
-        printDoc.write(".sg5-options{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-left:25px;margin-bottom:10px}");
-        printDoc.write(".sg5-ans-line{width:95%;height:20px;border-bottom:1px dotted #666;margin:5px 0 10px 25px}");
-        printDoc.write(".sg5-ans-box{width:95%;height:60px;border:1px solid #999;margin:5px 0 10px 25px}");
-        printDoc.write(".sg5-key-sheet{display:none;margin-top:20px;border-top:3px dashed #aaa;padding-top:15px}");
-        printDoc.write(".sg5-key-title{text-align:center;font-size:16pt;font-weight:900;text-decoration:underline;margin-bottom:15px}");
-        printDoc.write(".sg5-key-ans{font-weight:700;margin:0 0 6px 20px;color:#000}");
-        printDoc.write(".sg5-watermark{position:fixed;bottom:2mm;right:2mm;font-size:10pt;font-weight:800;color:#999;font-style:italic}");
-        printDoc.write("</style></head><body>");
-        printDoc.write("<main class='sg5-a4-sheet'>" + paper.innerHTML + "</main>");
-        printDoc.write("</body></html>");
-        printDoc.close();
+  var sel={
+    mcq:p.mcq.slice(0,wMcq),
+    fill:p.fill.slice(0,wFill),
+    tf:p.tf.slice(0,wTf),
+    gram:p.gram.slice(0,wGram),
+    pic:p.pic.slice(0,wPic),
+    m2:p.m2.slice(0,wM2)
+  };
+  var totalMarks=sel.mcq.length+sel.fill.length+sel.tf.length+sel.gram.length+sel.pic.length+(sel.m2.length*2);
+  var baseTest=test.value.trim()||"अध्ययन आधारित मूल्यमापन (LBA / FA)";
+  var lessonNums=ids.join(", ");
+  var lessonNames=ids.map(function(id){return id+". "+DB[id].title;}).join(" | ");
+  current={
+    school:school.value.trim()||"सरकारी मराठी उच्च प्राथमिक शाळा",
+    test:baseTest+" (पाठ क्र.: "+lessonNums+")",
+    lessonSummary:lessonNames,
+    marks:totalMarks,
+    time:timeEl.value,
+    sel:sel
+  };
+  render();
+  previewArea.style.display="block";
+  btnKey.disabled=false;btnPrev.disabled=false;btnPrint.disabled=false;
+  btnKey.textContent="🔑 उत्तरतालिका दाखवा / लपवा";
+  msg(totalMarks+" गुणांची इयत्ता 2 री मराठी प्रश्नपत्रिका (पाठ क्र.: "+lessonNums+") यशस्वीरीत्या तयार झाली.",true);
+  setTimeout(function(){try{previewArea.scrollIntoView({behavior:"smooth",block:"start"});}catch(e){previewArea.scrollIntoView();}},60);
+}
 
-        var key = printDoc.querySelector(".sg5-key-sheet");
-        if (key) key.style.display = "none";
-        printWindow.focus();
-        setTimeout(function() {
-            printWindow.print();
-            printWindow.close();
-        }, 500);
-    }
+function render(){
+  var d=current,s=d.sel,isAns=(paperMode==="qcas"),h="",key="",qn=1;
+  paper.className="sg2m26-sheet"+(isAns?"":" sg2m26-qpOnly");
+  h+='<div class="sg2m26-header">';
+  h+='<div class="sg2m26-school">'+esc(d.school)+'</div>';
+  h+='<div class="sg2m26-test">'+esc(d.test)+'</div>';
+  h+='<div class="sg2m26-lessonInfo">घटक : '+esc(d.lessonSummary)+'</div>';
+  h+='<div class="sg2m26-modeBadge">'+(isAns?"प्रश्न-कम-उत्तरपत्रिका (Question Cum Answer Sheet)":"प्रश्नपत्रिका (Question Paper)")+'</div>';
+  h+='<div class="sg2m26-meta"><span>इयत्ता: 2 री</span><span>विषय: मराठी (प्रथम भाषा)</span><span>एकूण गुण: '+d.marks+'</span><span>वेळ: '+d.time+' मिनिटे</span></div>';
+  if(isAns){
+    h+='<div class="sg2m26-studentRow"><span>विद्यार्थ्याचे नाव: ____________________________________</span><span>हजेरी क्र.: ______</span><span>दिनांक: ___/___/20__</span></div>';
+  }
+  h+='</div>';
 
+  key='<div id="sg2m26KeySheet" class="sg2m26-keySheet"><div class="sg2m26-keyTitle">उत्तरतालिका (Answer Key)</div>';
+
+  if(s.mcq.length){
+    h+='<div class="sg2m26-sec"><div class="sg2m26-qhead"><span>प्र. '+qn+'. योग्य पर्याय निवडून लिहा.</span><span class="sg2m26-qmarks">['+s.mcq.length+' × 1 = '+s.mcq.length+' गुण]</span></div>';
+    key+='<div class="sg2m26-qhead"><span>प्र. '+qn+'. बहुपर्यायी उत्तरे:</span></div>';
+    s.mcq.forEach(function(x,i){
+      h+='<div class="sg2m26-qblock"><div class="sg2m26-q">'+(i+1)+') '+esc(x[0])+'</div><div class="sg2m26-options">';
+      x[1].forEach(function(o,j){h+='<div>'+String.fromCharCode(65+j)+') '+esc(o)+'</div>';});
+      h+='</div>';
+      if(isAns){h+='<div class="sg2m26-ansLine"><span>उत्तर:</span><span class="sg2m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg2m26-keyAns">'+(i+1)+') '+esc(x[2])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.fill.length){
+    h+='<div class="sg2m26-sec"><div class="sg2m26-qhead"><span>प्र. '+qn+'. योग्य शब्दाने रिकाम्या जागा भरा.</span><span class="sg2m26-qmarks">['+s.fill.length+' × 1 = '+s.fill.length+' गुण]</span></div>';
+    key+='<div class="sg2m26-qhead"><span>प्र. '+qn+'. रिकाम्या जागा:</span></div>';
+    s.fill.forEach(function(x,i){
+      h+='<div class="sg2m26-qblock"><div class="sg2m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg2m26-ansLine"><span>उत्तर:</span><span class="sg2m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg2m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.tf.length){
+    h+='<div class="sg2m26-sec"><div class="sg2m26-qhead"><span>प्र. '+qn+'. चूक की बरोबर / योग्य जोड्या लिहा.</span><span class="sg2m26-qmarks">['+s.tf.length+' × 1 = '+s.tf.length+' गुण]</span></div>';
+    key+='<div class="sg2m26-qhead"><span>प्र. '+qn+'. चूक की बरोबर / जोड्या:</span></div>';
+    s.tf.forEach(function(x,i){
+      h+='<div class="sg2m26-qblock"><div class="sg2m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg2m26-ansLine"><span>उत्तर:</span><span class="sg2m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg2m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.gram.length){
+    h+='<div class="sg2m26-sec"><div class="sg2m26-qhead"><span>प्र. '+qn+'. शब्दखेळ व सोपा भाषाभ्यास (सूचनेप्रमाणे लिहा).</span><span class="sg2m26-qmarks">['+s.gram.length+' × 1 = '+s.gram.length+' गुण]</span></div>';
+    key+='<div class="sg2m26-qhead"><span>प्र. '+qn+'. भाषाभ्यास उत्तरे:</span></div>';
+    s.gram.forEach(function(x,i){
+      h+='<div class="sg2m26-qblock"><div class="sg2m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg2m26-ansLine"><span>उत्तर:</span><span class="sg2m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg2m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.pic.length){
+    h+='<div class="sg2m26-sec"><div class="sg2m26-qhead"><span>प्र. '+qn+'. चित्र पाहा व सोपे उत्तर लिहा.</span><span class="sg2m26-qmarks">['+s.pic.length+' × 1 = '+s.pic.length+' गुण]</span></div>';
+    key+='<div class="sg2m26-qhead"><span>प्र. '+qn+'. चित्र आधारित उत्तरे:</span></div>';
+    s.pic.forEach(function(x,i){
+      var svgMarkup=SVGS[x.svg]||SVGS.tree;
+      h+='<div class="sg2m26-qblock"><div class="sg2m26-picBox"><div class="sg2m26-picSvg">'+svgMarkup+'</div><div class="sg2m26-q" style="margin:0">'+(i+1)+') '+esc(x.q)+'</div></div>';
+      if(isAns){h+='<div class="sg2m26-ansLine"><span>उत्तर:</span><span class="sg2m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg2m26-keyAns">'+(i+1)+') '+esc(x.ans)+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m2.length){
+    h+='<div class="sg2m26-sec"><div class="sg2m26-qhead"><span>प्र. '+qn+'. खालील प्रश्नांची एका वाक्यात सोपी उत्तरे लिहा.</span><span class="sg2m26-qmarks">['+s.m2.length+' × 2 = '+(s.m2.length*2)+' गुण]</span></div>';
+    key+='<div class="sg2m26-qhead"><span>प्र. '+qn+'. एका वाक्यात उत्तरे:</span></div>';
+    s.m2.forEach(function(x,i){
+      h+='<div class="sg2m26-qblock"><div class="sg2m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg2m26-box"></div>';}
+      h+='</div>';
+      key+='<div class="sg2m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';
+  }
+
+  h+='<div class="sg2m26-watermark">SmartGuruji</div>';
+  key+='</div>';
+  paper.innerHTML=h+key;
+}
+
+btnGen.addEventListener("click",function(e){e.preventDefault();generate();});
+btnAll.addEventListener("click",function(){
+  var vis=Array.prototype.slice.call(lessonWrap.querySelectorAll(".sg2m26-lesson")).filter(function(el){return el.style.display!=="none";});
+  var allOn=vis.every(function(el){return el.querySelector(".sg2m26-chk").checked;});
+  vis.forEach(function(el){el.querySelector(".sg2m26-chk").checked=!allOn;});
+});
+btnKey.addEventListener("click",function(){
+  if(!current) return;
+  var s=paper.querySelector("#sg2m26KeySheet");
+  if(!s) return;
+  var show=s.style.display!=="block";
+  s.style.display=show?"block":"none";
+  btnKey.textContent=show?"🔐 उत्तरतालिका लपवा":"🔑 उत्तरतालिका दाखवा / लपवा";
+});
+btnPrev.addEventListener("click",function(){
+  if(!current) return;
+  try{previewArea.scrollIntoView({behavior:"smooth",block:"start"});}catch(e){previewArea.scrollIntoView();}
+});
+btnPrint.addEventListener("click",function(){
+  if(!current){alert("प्रथम पेपर तयार करा.");return;}
+  var clone=paper.cloneNode(true);
+  var ks=clone.querySelector("#sg2m26KeySheet");
+  if(ks){ks.parentNode.removeChild(ks);}
+  var pCss="@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap');@page{size:A4 portrait;margin:9mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}html,body{margin:0;padding:0;background:#fff;color:#000;font-family:'Mukta','Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:16.5px;line-height:1.72}.sg2m26-sheet{width:100%;min-height:270mm;padding:10mm 11mm 16mm;background:#fff;position:relative;border:2px solid #000;outline:1px solid #000;outline-offset:-5px}.sg2m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:13px}.sg2m26-school{font-size:21.5px;font-weight:800;margin:0}.sg2m26-test{font-size:18px;font-weight:800;margin:2px 0 3px}.sg2m26-lessonInfo{font-size:14px;font-weight:700;color:#1e293b;margin:0 0 4px}.sg2m26-modeBadge{display:inline-block;padding:1px 9px;border:1px solid #000;border-radius:4px;font-size:13px;font-weight:800;margin-bottom:4px}.sg2m26-meta{display:flex;justify-content:space-between;gap:8px;margin-top:5px;font-size:15px;font-weight:800;flex-wrap:wrap}.sg2m26-studentRow{display:flex;justify-content:space-between;gap:8px;margin-top:7px;padding-top:6px;border-top:1px dashed #555;font-size:14.5px;font-weight:700;flex-wrap:wrap}.sg2m26-sec{margin-bottom:11px}.sg2m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:17px;font-weight:800;margin:11px 0 6px;padding-bottom:2px;border-bottom:1px solid #94a3b8}.sg2m26-qmarks{font-size:14px;font-weight:800;white-space:nowrap;margin-left:8px}.sg2m26-qblock{margin:6px 0 10px;break-inside:avoid;page-break-inside:avoid}.sg2m26-q{margin:4px 0 3px 8px;font-weight:700}.sg2m26-picBox{display:flex;align-items:center;gap:12px;margin:5px 0 7px 18px;padding:8px 10px;border:1px solid #94a3b8;border-radius:8px;background:#f8fafc}.sg2m26-picSvg{flex-shrink:0;width:86px;height:70px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #94a3b8;border-radius:6px;padding:3px}.sg2m26-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;margin:3px 0 5px 20px;font-size:15.2px;font-weight:600}.sg2m26-ansLine{display:flex;align-items:flex-end;gap:7px;margin:6px 0 10px 20px;font-size:14.5px;font-weight:700}.sg2m26-line{flex:1;height:26px;border-bottom:1.3px dotted #444}.sg2m26-box{width:94%;height:68px;margin:5px 0 10px 20px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 32px,#e2e8f0 32px,#e2e8f0 33px)}.sg2m26-watermark{position:fixed;right:12mm;bottom:7mm;font-size:9.5px;color:rgba(0,0,0,.44);font-style:italic;font-weight:800;letter-spacing:.4px}";
+  try{
+    var fr=document.createElement("iframe");
+    fr.style.cssText="position:fixed;right:0;bottom:0;width:0;height:0;border:0";
+    document.body.appendChild(fr);
+    var doc=fr.contentWindow.document;
+    doc.open();
+    doc.write('<!DOCTYPE html><html lang="mr"><head><meta charset="UTF-8"><title>इयत्ता 2 री मराठी LBA / FA प्रश्नपत्रिका - SmartGuruji</title><style>'+pCss+'</style></head><body>'+clone.outerHTML+'</body></html>');
+    doc.close();
+    setTimeout(function(){
+      try{fr.contentWindow.focus();fr.contentWindow.print();}
+      catch(err){window.print();}
+      finally{setTimeout(function(){if(fr.parentNode){fr.parentNode.removeChild(fr);}},2000);}
+    },600);
+  }catch(e){
+    window.print();
+  }
+});
+}
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",initSg2Mar26);}
+else{initSg2Mar26();}
 })();
 </script>
-</body>
-</html>
